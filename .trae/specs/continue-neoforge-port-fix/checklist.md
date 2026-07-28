@@ -1,0 +1,8 @@
+- [x] 构建使用 JDK 21，且 `compileJava` 实际进入源码编译阶段
+- [x] 生产源码不再引用未提供的 Fabric Loader、Fabric API 或 iCommon 类型
+- [ ] 当前编译日志中的 Minecraft 类名均符合 NeoForge 1.21.1 官方映射
+- [x] 不存在 Bukkit/Minecraft 同名类型导致的歧义导入
+- [ ] `compileJava` 成功完成
+- [ ] `build` 成功完成
+- [ ] `build/libs` 生成目标 NeoForge 模组 JAR
+- [ ] JAR 包含正确的 `neoforge.mods.toml` 元数据

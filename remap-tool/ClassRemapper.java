@@ -72,7 +72,7 @@ public class ClassRemapper {
             if (inter != null) {
                 String yarn = interToYarn.get(inter);
                 if (yarn != null) {
-                    classMap.put(yarn, official);
+                    classMap.put(yarn.replace('/', '.'), official);
                 }
             }
         }
@@ -83,15 +83,18 @@ public class ClassRemapper {
             String inter = e.getValue();
             String official = obfToOfficial.get(obf);
             if (official != null) {
-                classMap.put(inter, official);
+                classMap.put(inter.replace('/', '.'), official);
             }
         }
 
-        // build obf -> official
+        // build obf -> official (skip single-component names to avoid collisions)
         for (Map.Entry<String, String> e : obfToOfficial.entrySet()) {
             String obf = e.getKey();
             String official = e.getValue();
-            classMap.put(obf, official);
+            String obfDot = obf.replace('/', '.');
+            // Skip single-component obfuscated names (they collide with local variables)
+            if (obfDot.lastIndexOf('.') < 0) continue;
+            classMap.put(obfDot, official);
         }
     }
 
@@ -244,6 +247,8 @@ public class ClassRemapper {
         StringBuffer sb = new StringBuffer();
         while (m.find()) {
             String matched = m.group();
+            // Skip single-letter identifiers (they're local variables, not class names)
+            if (matched.length() < 2) continue;
             // First try fully qualified map
             String replacement = classMap.get(matched);
             if (replacement == null) {
