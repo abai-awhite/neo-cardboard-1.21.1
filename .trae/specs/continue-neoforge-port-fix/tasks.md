@@ -22,3 +22,15 @@
 - Task 3 depends on Task 1 and Task 2.
 - Task 4 depends on Task 3.
 - Task 5 depends on Task 4.
+
+- [ ] Task 6: 清理残余 Fabric 事件 API 与配置兼容层
+  - [x] 用项目内最小事件容器替换 `net.fabricmc.fabric.api.event.*` 直接依赖。
+  - [x] 用现有 Bukkit/YAML 配置实现替换 `me.isaiah.config.*`。
+
+- [ ] Task 7: 继续迁移高频 NMS/Yarn 包名错误
+  - [ ] 修复 `net.minecraft.screen.*`、`net.minecraft.component.*`、BossBar、Scoreboard、GameEvent、ServerResourcePack 等高频错误。
+  - [ ] 每轮重新执行 `compileJava` 并记录新的真实首批错误。
+
+- [ ] Task 8: 批量清理实体实现中的 Bukkit/NMS 同名类型冲突
+  - [x] 已处理多批实体实现中的同名冲突并验证编译继续推进。
+  - [ ] 继续处理 Frog、WanderingTrader、WitherSkeleton、Wolf、Panda 等下一批前排冲突。
