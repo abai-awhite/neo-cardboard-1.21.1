@@ -1,0 +1,604 @@
+package org.bukkit.craftbukkit;
+
+import com.javazilla.bukkitfabric.BukkitFabricMod;
+import com.javazilla.bukkitfabric.interfaces.IMixinMinecraftServer;
+import com.javazilla.bukkitfabric.interfaces.IMixinWorldSaveHandler;
+import com.mojang.authlib.GameProfile;
+import com.mojang.serialization.DataResult;
+import com.mojang.serialization.DynamicOps;
+
+import io.papermc.paper.persistence.PaperPersistentDataContainerView;
+import io.papermc.paper.persistence.PersistentDataContainerView;
+
+import java.io.File;
+import java.time.Duration;
+import java.time.Instant;
+import java.util.Date;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.UUID;
+import java.util.logging.Level;
+
+import net.minecraft.nbt.NbtCompound;
+import net.minecraft.nbt.NbtElement;
+import net.minecraft.nbt.NbtList;
+import net.minecraft.nbt.NbtOps;
+import net.minecraft.registry.RegistryKey;
+import net.minecraft.server.WhitelistEntry;
+import net.minecraft.server.world.ServerWorld;
+import net.minecraft.util.math.GlobalPos;
+import net.minecraft.world.PlayerSaveHandler;
+import org.bukkit.BanEntry;
+import org.bukkit.BanList;
+import org.bukkit.Bukkit;
+import org.bukkit.Location;
+import org.bukkit.Material;
+import org.bukkit.OfflinePlayer;
+import org.bukkit.Server;
+import org.bukkit.Statistic;
+import org.bukkit.World;
+import org.bukkit.configuration.serialization.ConfigurationSerializable;
+import org.bukkit.configuration.serialization.SerializableAs;
+import org.bukkit.craftbukkit.entity.memory.CraftMemoryMapper;
+import org.bukkit.entity.EntityType;
+import org.bukkit.entity.Player;
+import org.bukkit.metadata.MetadataValue;
+import org.bukkit.plugin.Plugin;
+import org.bukkit.profile.PlayerProfile;
+import org.jetbrains.annotations.NotNull;
+import org.jetbrains.annotations.Nullable;
+
+@SerializableAs("Player")
+public class CraftOfflinePlayer implements OfflinePlayer, ConfigurationSerializable {
+
+    private final GameProfile profile;
+    private final CraftServer server;
+    private final PlayerSaveHandler storage;
+
+    protected CraftOfflinePlayer(CraftServer server, GameProfile profile) {
+        this.server = server;
+        this.profile = profile;
+        this.storage = ((IMixinMinecraftServer)server.getServer()).getSaveHandler_BF();
+    }
+
+    public GameProfile getProfile() {
+        return profile;
+    }
+
+    @Override
+    public boolean isOnline() {
+        System.out.println("isOnline: " + profile.toString() + ", " + (getPlayer() != null));
+        return getPlayer() != null;
+    }
+
+    @Override
+    public String getName() {
+        Player player = getPlayer();
+        if (player != null)
+            return player.getName();
+
+        // This might not match lastKnownName but if not it should be more correct
+        if (profile.getName() != null)
+            return profile.getName();
+
+        NbtCompound data = getBukkitData();
+        return (data != null && data.contains("lastKnownName")) ? data.getString("lastKnownName") : null;
+    }
+
+    @Override
+    public UUID getUniqueId() {
+        return profile.getId();
+    }
+
+    public Server getServer() {
+        return server;
+    }
+
+    @Override
+    public boolean isOp() {
+        return server.getHandle().getPlayerManager().isOperator(profile);
+    }
+
+    @Override
+    public void setOp(boolean value) {
+        if (value == isOp()) return;
+
+        if (value) server.getHandle().getPlayerManager().addToOperators(profile);
+        else server.getHandle().getPlayerManager().removeFromOperators(profile);
+    }
+
+    @Override
+    public boolean isBanned() {
+        return (getName() == null) ? false : server.getBanList(BanList.Type.NAME).isBanned(getName());
+    }
+
+    public void setBanned(boolean value) {
+        if (getName() == null) {
+            return;
+        }
+
+        if (value) {
+        	server.getBanList(BanList.Type.PROFILE).addBan(this.getPlayerProfile(), null, (Date)null, null);
+        } else {
+            server.getBanList(BanList.Type.PROFILE).pardon(this.getPlayerProfile());
+        }
+    }
+
+    @Override
+    public boolean isWhitelisted() {
+        return server.getHandle().getPlayerManager().getWhitelist().isAllowed(profile);
+    }
+
+    @Override
+    public void setWhitelisted(boolean value) {
+        if (value) {
+            server.getHandle().getPlayerManager().getWhitelist().add(new WhitelistEntry(profile));
+        } else {
+            server.getHandle().getPlayerManager().getWhitelist().remove(profile);
+        }
+    }
+
+    @Override
+    public Map<String, Object> serialize() {
+        Map<String, Object> result = new LinkedHashMap<String, Object>();
+
+        result.put("UUID", profile.getId().toString());
+
+        return result;
+    }
+
+    public static OfflinePlayer deserialize(Map<String, Object> args) {
+        // Backwards comparability
+        if (args.get("name") != null)
+            return Bukkit.getServer().getOfflinePlayer((String) args.get("name"));
+        return Bukkit.getServer().getOfflinePlayer(UUID.fromString((String) args.get("UUID")));
+    }
+
+    @Override
+    public String toString() {
+        return getClass().getSimpleName() + "[UUID=" + profile.getId() + "]";
+    }
+
+    @Override
+    public Player getPlayer() {
+        return server.getPlayer(getUniqueId());
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (obj == null || !(obj instanceof OfflinePlayer)) {
+            return false;
+        }
+
+        OfflinePlayer other = (OfflinePlayer) obj;
+        if ((this.getUniqueId() == null) || (other.getUniqueId() == null)) {
+            return false;
+        }
+
+        return this.getUniqueId().equals(other.getUniqueId());
+    }
+
+    @Override
+    public int hashCode() {
+        int hash = 5;
+        hash = 97 * hash + (this.getUniqueId() != null ? this.getUniqueId().hashCode() : 0);
+        return hash;
+    }
+
+    private NbtCompound getData() {
+        return ((IMixinWorldSaveHandler)storage).getPlayerData(getUniqueId().toString());
+    }
+
+    private NbtCompound getBukkitData() {
+        NbtCompound result = getData();
+
+        if (result != null) {
+            if (!result.contains("bukkit"))
+                result.put("bukkit", new NbtCompound());
+            result = result.getCompound("bukkit");
+        }
+
+        return result;
+    }
+
+    private File getDataFile() {
+        return new File(storage.playerDataDir, getUniqueId() + ".dat");
+    }
+
+    @Override
+    public long getFirstPlayed() {
+        Player player = getPlayer();
+        if (player != null) return player.getFirstPlayed();
+
+        NbtCompound data = getBukkitData();
+
+        if (data != null) {
+            if (data.contains("firstPlayed")) {
+                return data.getLong("firstPlayed");
+            } else {
+                File file = getDataFile();
+                return file.lastModified();
+            }
+        } else return 0;
+    }
+
+    @Override
+    public long getLastPlayed() {
+        Player player = getPlayer();
+        if (player != null) return player.getLastPlayed();
+
+        NbtCompound data = getBukkitData();
+        return data != null ? ((data.contains("lastPlayed")) ? data.getLong("lastPlayed") : getDataFile().lastModified()) : 0;
+    }
+
+    @Override
+    public boolean hasPlayedBefore() {
+        return getData() != null;
+    }
+
+    @Override
+    public Location getBedSpawnLocation() {
+        NbtCompound data = getData();
+        if (data == null) return null;
+
+        if (data.contains("SpawnX") && data.contains("SpawnY") && data.contains("SpawnZ")) {
+            String spawnWorld = data.getString("SpawnWorld");
+            if (spawnWorld.equals(""))
+                spawnWorld = server.getWorlds().get(0).getName();
+            return new Location(server.getWorld(spawnWorld), data.getInt("SpawnX"), data.getInt("SpawnY"), data.getInt("SpawnZ"));
+        }
+        return null;
+    }
+
+    public void setMetadata(String metadataKey, MetadataValue metadataValue) {
+        // TODO auto-generated method stub
+    }
+
+    public List<MetadataValue> getMetadata(String metadataKey) {
+        // TODO auto-generated method stub
+        return null;
+    }
+
+    public boolean hasMetadata(String metadataKey) {
+        // TODO auto-generated method stub
+        return false;
+    }
+
+    public void removeMetadata(String metadataKey, Plugin plugin) {
+        // TODO auto-generated method stub
+    }
+
+    @Override
+    public void incrementStatistic(Statistic statistic) {
+        if (isOnline()) {
+            getPlayer().incrementStatistic(statistic);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void decrementStatistic(Statistic statistic) {
+        if (isOnline()) {
+            getPlayer().decrementStatistic(statistic);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public int getStatistic(Statistic statistic) {
+        if (isOnline()) {
+            return getPlayer().getStatistic(statistic);
+        } else {
+            return 0;    // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void incrementStatistic(Statistic statistic, int amount) {
+        if (isOnline()) {
+            getPlayer().incrementStatistic(statistic, amount);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void decrementStatistic(Statistic statistic, int amount) {
+        if (isOnline()) {
+            getPlayer().decrementStatistic(statistic, amount);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void setStatistic(Statistic statistic, int newValue) {
+        if (isOnline()) {
+            getPlayer().setStatistic(statistic, newValue);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void incrementStatistic(Statistic statistic, Material material) {
+        if (isOnline()) {
+            getPlayer().incrementStatistic(statistic, material);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void decrementStatistic(Statistic statistic, Material material) {
+        if (isOnline()) {
+            getPlayer().decrementStatistic(statistic, material);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public int getStatistic(Statistic statistic, Material material) {
+        if (isOnline()) {
+            return getPlayer().getStatistic(statistic, material);
+        } else {
+            return 0;     // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void incrementStatistic(Statistic statistic, Material material, int amount) {
+        if (isOnline()) {
+            getPlayer().incrementStatistic(statistic, material, amount);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void decrementStatistic(Statistic statistic, Material material, int amount) {
+        if (isOnline()) {
+            getPlayer().decrementStatistic(statistic, material, amount);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void setStatistic(Statistic statistic, Material material, int newValue) {
+        if (isOnline()) {
+            getPlayer().setStatistic(statistic, material, newValue);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void incrementStatistic(Statistic statistic, EntityType entityType) {
+        if (isOnline()) {
+            getPlayer().incrementStatistic(statistic, entityType);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void decrementStatistic(Statistic statistic, EntityType entityType) {
+        if (isOnline()) {
+            getPlayer().decrementStatistic(statistic, entityType);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public int getStatistic(Statistic statistic, EntityType entityType) {
+        if (isOnline()) {
+            return getPlayer().getStatistic(statistic, entityType);
+        } else {
+            // TODO auto-generated method stub
+            return 0;
+        }
+    }
+
+    @Override
+    public void incrementStatistic(Statistic statistic, EntityType entityType, int amount) {
+        if (isOnline()) {
+            getPlayer().incrementStatistic(statistic, entityType, amount);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void decrementStatistic(Statistic statistic, EntityType entityType, int amount) {
+        if (isOnline()) {
+            getPlayer().decrementStatistic(statistic, entityType, amount);
+        } else {
+            // TODO auto-generated method stub
+        }
+    }
+
+    @Override
+    public void setStatistic(Statistic statistic, EntityType entityType, int newValue) {
+        // TODO auto-generated method stub
+    }
+
+    @Override
+    public long getLastLogin() {
+        Player player = this.getPlayer();
+        if (player != null) {
+            return player.getLastLogin();
+        }
+        NbtCompound data = this.getPaperData();
+        if (data != null) {
+            if (data.contains("LastLogin")) {
+                return data.getLong("LastLogin");
+            }
+            File file = this.getDataFile();
+            return file.lastModified();
+        }
+        return 0L;
+    }
+
+    @Override
+    public long getLastSeen() {
+        Player player = this.getPlayer();
+        if (player != null) {
+            return player.getLastSeen();
+        }
+        NbtCompound data = this.getPaperData();
+        if (data != null) {
+            if (data.contains("LastSeen")) {
+                return data.getLong("LastSeen");
+            }
+            File file = this.getDataFile();
+            return file.lastModified();
+        }
+        return 0L;
+    }
+    
+    private NbtCompound getPaperData() {
+        NbtCompound result = this.getData();
+        if (result != null) {
+            if (!result.contains("Paper")) {
+                result.put("Paper", new NbtCompound());
+            }
+            result = result.getCompound("Paper");
+        }
+        return result;
+    }
+
+	// @Override
+	public @NotNull com.destroystokyo.paper.profile.@NotNull PlayerProfile getPlayerProfile() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public @Nullable Location getLastDeathLocation() {
+        if (this.getData().contains("LastDeathLocation", 10)) {
+            return GlobalPos.CODEC.parse(NbtOps.INSTANCE, this.getData().get("LastDeathLocation")).result().map(CraftMemoryMapper::fromNms).orElse(null);
+        }
+        return null;
+	}
+
+	@Override
+	public boolean isConnected() {
+		return false;
+	}
+
+	@Override
+	public <E extends BanEntry<? super com.destroystokyo.paper.profile.PlayerProfile>> @Nullable E ban(
+			@Nullable String reason, @Nullable Date expires, @Nullable String source) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public <E extends BanEntry<? super com.destroystokyo.paper.profile.PlayerProfile>> @Nullable E ban(
+			@Nullable String reason, @Nullable Instant expires, @Nullable String source) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public <E extends BanEntry<? super com.destroystokyo.paper.profile.PlayerProfile>> @Nullable E ban(
+			@Nullable String reason, @Nullable Duration duration, @Nullable String source) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+	
+	// 1.20.4 API:
+
+	@Override
+	public @Nullable Location getRespawnLocation() {
+        NbtCompound data = this.getData();
+        if (data == null) {
+            return null;
+        }
+        if (data.contains("SpawnX") && data.contains("SpawnY") && data.contains("SpawnZ")) {
+            float respawnAngle = data.getFloat("SpawnAngle");
+            World spawnWorld = this.server.getWorld(data.getString("SpawnWorld"));
+            if (data.contains("SpawnDimension")) {
+                DataResult< RegistryKey<net.minecraft.world.World> > result =
+                		net.minecraft.world.World.CODEC.parse((DynamicOps)NbtOps.INSTANCE, data.get("SpawnDimension"));
+                RegistryKey<net.minecraft.world.World> levelKey =
+                		result.resultOrPartial(arg_0 -> (BukkitFabricMod.LOGGER).log(Level.FINE, "", arg_0)).orElse(net.minecraft.world.World.OVERWORLD);
+                ServerWorld level = this.server.console.getWorld(levelKey);
+                World world = spawnWorld = level != null ? level.getWorld() : spawnWorld;
+            }
+            if (spawnWorld == null) {
+                return null;
+            }
+            return new Location(spawnWorld, (double)data.getInt("SpawnX"), (double)data.getInt("SpawnY"), (double)data.getInt("SpawnZ"), respawnAngle, 0.0f);
+        }
+        return null;
+	}
+
+	@Override
+	public @Nullable Location getLocation() {
+        NbtCompound data = this.getData();
+        if (data == null) {
+            return null;
+        }
+
+        if (data.contains("Pos") && data.contains("Rotation")) {
+            NbtList position = (NbtList) data.get("Pos");
+            NbtList rotation = (NbtList) data.get("Rotation");
+
+            UUID uuid = new UUID(data.getLong("WorldUUIDMost"), data.getLong("WorldUUIDLeast"));
+
+            return new Location(this.server.getWorld(uuid),
+                position.getDouble(0),
+                position.getDouble(1),
+                position.getDouble(2),
+                rotation.getFloat(0),
+                rotation.getFloat(1)
+            );
+        }
+
+        return null;
+	}
+
+	@Override
+	public @NotNull PersistentDataContainerView getPersistentDataContainer() {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	/*
+	// Paper start - Add Offline PDC API
+	private static final org.bukkit.craftbukkit.persistence.CraftPersistentDataTypeRegistry DATA_TYPE_REGISTRY = new org.bukkit.craftbukkit.persistence.CraftPersistentDataTypeRegistry();
+	private io.papermc.paper.persistence.@org.checkerframework.checker.nullness.qual.MonotonicNonNull PersistentDataContainerView persistentDataContainerView;
+
+	@Override
+	public io.papermc.paper.persistence.PersistentDataContainerView getPersistentDataContainer() {
+	    if (this.persistentDataContainerView == null) {
+	        this.persistentDataContainerView = new io.papermc.paper.persistence.PaperPersistentDataContainerView(DATA_TYPE_REGISTRY) {
+
+	            private CompoundTag getPersistentTag() {
+	                return net.minecraft.Optionull.map(CraftOfflinePlayer.this.getData(), data -> data.getCompound("BukkitValues"));
+	            }
+
+	            @Override
+	            public CompoundTag toTagCompound() {
+	                return java.util.Objects.requireNonNullElseGet(this.getPersistentTag(), CompoundTag::new);
+	            }
+
+	            @Override
+	            public net.minecraft.nbt.Tag getTag(String key) {
+	                return net.minecraft.Optionull.map(this.getPersistentTag(), tag -> tag.get(key));
+	            }
+	        };
+	    }
+	    return this.persistentDataContainerView;
+	}
+	// Paper end - Add Offline PDC API
+	*/
+
+}
