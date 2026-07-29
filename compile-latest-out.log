@@ -1,0 +1,58 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.14/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Creating Minecraft artifacts without recompilation.
+[-Xlint:-deprecation, -Xlint:-removal, -Xlint:-dep-ann, -XDignore.symbol.file]
+[-Xlint:-deprecation, -Xlint:-removal, -Xlint:-dep-ann, -XDignore.symbol.file]
+
+> Task :createMinecraftArtifacts
+Loaded 145 artifacts from G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\build\tmp\createMinecraftArtifacts\nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadJson[0m[0m
+ [1m[92mDONE [0m Completed [4mdownloadJson[0m in 0.03s
+[1m*** Started working on [4mdownloadClient[0m[0m
+[1m*** Started working on [4mdownloadClientMappings[0m[0m
+[1m*** Started working on [4mdownloadServer[0m[0m
+ [1m[92mDONE [0m Completed [4mdownloadClient[0m in 0.04s
+ [1m[92mDONE [0m Completed [4mdownloadClientMappings[0m in 0.04s
+ [1m[92mDONE [0m Completed [4mdownloadServer[0m in 0.04s
+[1m*** Started working on [4mmergeMappings[0m[0m
+ [1m[92mREUSE[0m Used cache of [4mmergeMappings[0m in 0.01s
+[1m*** Started working on [4mstripClient[0m[0m
+ [1m[92mREUSE[0m Used cache of [4mstripClient[0m in 0.00s
+[1m*** Started working on [4mextractServer[0m[0m
+ [1m[92mREUSE[0m Used cache of [4mextractServer[0m in 0.00s
+[1m*** Started working on [4mstripServer[0m[0m
+ [1m[92mREUSE[0m Used cache of [4mstripServer[0m in 0.00s
+[1m*** Started working on [4mmerge[0m[0m
+ [1m[92mREUSE[0m Used cache of [4mmerge[0m in 0.00s
+[1m*** Started working on [4mrename[0m[0m
+ [1m[92mREUSE[0m Used cache of [4mrename[0m in 0.00s
+[1m*** Started working on [4mbinaryPatch[0m[0m
+ [1m[92mREUSE[0m Used cache of [4mbinaryPatch[0m in 0.00s
+[1m*** Started working on [4mcopyUnpatchedClasses[0m[0m
+ [1m[92mREUSE[0m Used cache of [4mcopyUnpatchedClasses[0m in 0.00s
+[1m*** Started working on [4mapplyDevTransforms[0m[0m
+ RUN   Running external tool net.neoforged.installertools:installertools:4.0.12:fatjar
+ [1m[92mDONE [0m Completed [4mapplyDevTransforms[0m in 5.25s
+[1m*** Started working on [4mbinaryWithNeoForge[0m[0m
+ [1m[92mDONE [0m Completed [4mbinaryWithNeoForge[0m in 7.63s
+Total runtime: 18.88s
+
+
+> Task :createVersionFile
+createVersionFile called. Path G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\com\javazilla\bukkitfabric
+
+> Task :compileJava
+Jabel: initialized
+
+> Task :compileJava FAILED
+
+[Incubating] Problems report is available at: file:///G:/Desktop/neo-cardboard-1.21.1/cardboard-neoforge-1.21.1/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+3 actionable tasks: 3 executed

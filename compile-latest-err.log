@@ -1,0 +1,1004 @@
+WARNING: A Java agent has been loaded dynamically (C:\Users\17137\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.14.9\dfb8707031008535048bad2b69735f46d0b6c5e5\byte-buddy-agent-1.14.9.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:203: 错误: PlayerImpl不是抽象的, 并且未覆盖Player中的抽象方法getFlySpeed()
+public class PlayerImpl extends CraftHumanEntity implements Player {
+       ^
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:387: 错误: 找不到符号
+        return CraftServer.server.getPlayerList().isWhitelisted(nms.getGameProfile());
+                                                 ^
+  符号:   方法 isWhitelisted(GameProfile)
+  位置: 类 DedicatedPlayerList
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:393: 错误: 找不到符号
+            nms.getServer().getPlayerList().getWhitelist().add(new net.minecraft.server.players.UserWhiteListEntry(nms.getGameProfile()));
+                                           ^
+  符号:   方法 getWhitelist()
+  位置: 类 PlayerList
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:394: 错误: 找不到符号
+        else nms.getServer().getPlayerList().getWhitelist().remove(nms.getGameProfile());
+                                            ^
+  符号:   方法 getWhitelist()
+  位置: 类 PlayerList
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:534: 错误: 方法不会覆盖或实现超类型的方法
+    @Override
+    ^
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:575: 错误: 找不到符号
+        return getHandle().getPlayerListName() == null ? getName() : CraftChatMessage.fromComponent(getHandle().getPlayerListName());
+                          ^
+  符号:   方法 getPlayerListName()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:575: 错误: 找不到符号
+        return getHandle().getPlayerListName() == null ? getName() : CraftChatMessage.fromComponent(getHandle().getPlayerListName());
+                                                                                                               ^
+  符号:   方法 getPlayerListName()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:619: 错误: 找不到符号
+        return nms.forwardSpeed;
+                  ^
+  符号:   变量 forwardSpeed
+  位置: 类型为ServerPlayer的变量 nms
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:665: 错误: 方法不会覆盖或实现超类型的方法
+    @Override
+    ^
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:682: 错误: 找不到符号
+        ((IMixinMinecraftServer)CraftServer.server).getSaveHandler_BF().loadPlayerData(nms);
+                                                                       ^
+  符号:   方法 loadPlayerData(ServerPlayer)
+  位置: 类 PlayerDataStorage
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:689: 错误: 找不到符号
+        getHandle().useBook(org.bukkit.craftbukkit.inventory.CraftItemStack.asNMSCopy(book), net.minecraft.world.InteractionHand.MAIN_HAND);
+                   ^
+  符号:   方法 useBook(ItemStack,InteractionHand)
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:863: 错误: 找不到符号
+        ((IMixinMinecraftServer)CraftServer.server).getSaveHandler_BF().savePlayerData(nms);
+                                                                       ^
+  符号:   方法 savePlayerData(ServerPlayer)
+  位置: 类 PlayerDataStorage
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:956: 错误: 找不到符号
+        sign.getFrontText().withColor(net.minecraft.world.item.DyeColor.byId(dyeColor.getWoolData()));
+                           ^
+  符号:   方法 withColor(DyeColor)
+  位置: 类 SignText
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1011: 错误: 方法不会覆盖或实现超类型的方法
+    @Override
+    ^
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1115: 错误: 方法不会覆盖或实现超类型的方法
+    @Override
+    ^
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1140: 错误: 方法不会覆盖或实现超类型的方法
+    @Override
+    ^
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1238: 错误: 程序包net.minecraft.sound不存在
+        getHandle().connection.send(new net.minecraft.network.protocol.game.ClientboundStopSoundPacket(ResourceLocation.withDefaultNamespace(sound), category == null ? net.minecraft.sound.SoundCategory.MASTER : net.minecraft.sound.SoundCategory.valueOf(category.name())));
+                                                                                                                                                                                           ^
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1238: 错误: 程序包net.minecraft.sound不存在
+        getHandle().connection.send(new net.minecraft.network.protocol.game.ClientboundStopSoundPacket(ResourceLocation.withDefaultNamespace(sound), category == null ? net.minecraft.sound.SoundCategory.MASTER : net.minecraft.sound.SoundCategory.valueOf(category.name())));
+                                                                                                                                                                                                                                      ^
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1245: 错误: 找不到符号
+        nms.server.getCommandManager().sendCommandTree(nms);
+                  ^
+  符号:   方法 getCommandManager()
+  位置: 类型为MinecraftServer的变量 server
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1250: 错误: 找不到符号
+        this.getHandle().currentScreenHandler.syncState();
+                        ^
+  符号:   变量 currentScreenHandler
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1256: 错误: 找不到符号
+        return GameMode.getByValue(getHandle().gameMode.getGameMode().getId());
+                                                       ^
+  符号:   方法 getGameMode()
+  位置: 类型为ServerPlayerGameMode的变量 gameMode
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1267: 错误: 找不到符号
+        getHandle().changeGameMode(net.minecraft.world.GameMode.byId(mode.getValue()));
+                                                      ^
+  符号:   类 GameMode
+  位置: 程序包 net.minecraft.world
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1280: 错误: 找不到符号
+            return CraftServer.server.getPlayerList().isOperator(getProfile());
+                                                     ^
+  符号:   方法 isOperator(GameProfile)
+  位置: 类 DedicatedPlayerList
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1286: 错误: 找不到符号
+                return CraftServer.server.getPlayerList().isOperator(gp);
+                                                         ^
+  符号:   方法 isOperator(GameProfile)
+  位置: 类 DedicatedPlayerList
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1296: 错误: 找不到符号
+             nms.server.getPlayerList().addToOperators(nms.getGameProfile());
+                                       ^
+  符号:   方法 addToOperators(GameProfile)
+  位置: 类 PlayerList
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1297: 错误: 找不到符号
+        else nms.server.getPlayerList().removeFromOperators(nms.getGameProfile());
+                                       ^
+  符号:   方法 removeFromOperators(GameProfile)
+  位置: 类 PlayerList
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1309: 错误: 找不到符号
+        if (getHealth() == 0 || entity.isRemoved() || entity.connection == null || entity.hasPassengers())
+                                                                                         ^
+  符号:   方法 hasPassengers()
+  位置: 类型为ServerPlayer的变量 entity
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1328: 错误: inventory在Player中不是公共的; 无法从外部程序包中对其进行访问
+        if (getHandle().inventory != getHandle().inventory)
+                       ^
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1328: 错误: inventory在Player中不是公共的; 无法从外部程序包中对其进行访问
+        if (getHandle().inventory != getHandle().inventory)
+                                                ^
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1329: 错误: 找不到符号
+            getHandle().closeHandledScreen();
+                       ^
+  符号:   方法 closeHandledScreen()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1411: 错误: 找不到符号
+                nms.getServer().getPlayerList().respawnPlayer( getHandle(), false, RemovalReason.KILLED );
+                                               ^
+  符号:   方法 respawnPlayer(ServerPlayer,boolean,RemovalReason)
+  位置: 类 PlayerList
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1467: 错误: 找不到符号
+        World world = ((IMixinWorld)getHandle().server.getWorld(getHandle().getSpawnPointDimension())).getWorldImpl();
+                                                                           ^
+  符号:   方法 getSpawnPointDimension()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1468: 错误: 找不到符号
+        net.minecraft.core.BlockPos bed = getHandle().getSpawnPointPosition();
+                                                     ^
+  符号:   方法 getSpawnPointPosition()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1471: 错误: 找不到符号
+            Optional<net.minecraft.world.phys.Vec3> spawnLoc = ServerPlayerEntity.findRespawnPosition((net.minecraft.server.level.ServerLevel) ((WorldImpl) world).getHandle(), bed, getHandle().getSpawnAngle(), getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position);
+                                                               ^
+  符号:   变量 ServerPlayerEntity
+  位置: 类 PlayerImpl
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1471: 错误: 找不到符号
+            Optional<net.minecraft.world.phys.Vec3> spawnLoc = ServerPlayerEntity.findRespawnPosition((net.minecraft.server.level.ServerLevel) ((WorldImpl) world).getHandle(), bed, getHandle().getSpawnAngle(), getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position);
+                                                                                                                                                                                                ^
+  符号:   方法 getSpawnAngle()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1471: 错误: 找不到符号
+            Optional<net.minecraft.world.phys.Vec3> spawnLoc = ServerPlayerEntity.findRespawnPosition((net.minecraft.server.level.ServerLevel) ((WorldImpl) world).getHandle(), bed, getHandle().getSpawnAngle(), getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position);
+                                                                                                                                                                                                                             ^
+  符号:   方法 isSpawnForced()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1488: 错误: 找不到符号
+            getHandle().setSpawnPoint(null, null, 0, override, false);
+                       ^
+  符号:   方法 setSpawnPoint(<空值>,<空值>,int,boolean,boolean)
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1489: 错误: 找不到符号
+        } else getHandle().setSpawnPoint(((WorldImpl) location.getWorld()).getHandle().getRegistryKey(), new net.minecraft.core.BlockPos(location.getBlockX(), location.getBlockY(), location.getBlockZ()), location.getYaw(), override, false);
+                                                                                      ^
+  符号:   方法 getRegistryKey()
+  位置: 类 ServerLevel
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1813: 错误: 找不到符号
+		return this.getHandle().connection.getLatency();
+		                                  ^
+  符号:   方法 getLatency()
+  位置: 类型为ServerGamePacketListenerImpl的变量 connection
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1911: 错误: 找不到符号
+        return nms.gameMode.tryBreakBlock(new net.minecraft.core.BlockPos(b.getX(), b.getY(), b.getZ()));
+                           ^
+  符号:   方法 tryBreakBlock(BlockPos)
+  位置: 类型为ServerPlayerGameMode的变量 gameMode
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1980: 错误: 找不到符号
+		net.minecraft.world.level.GameType previousGameMode = this.getHandle().gameMode.getPreviousGameMode();
+		                                                                               ^
+  符号:   方法 getPreviousGameMode()
+  位置: 类型为ServerPlayerGameMode的变量 gameMode
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2189: 错误: 找不到符号
+            this.getHandle().connection.send(new net.minecraft.network.protocol.game.ClientboundGameEventPacket(GameStateChangeS2CPacket.ELDER_GUARDIAN_EFFECT, silent ? 0.0f : 1.0f));
+                                                                                                                ^
+  符号:   变量 GameStateChangeS2CPacket
+  位置: 类 PlayerImpl
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2226: 错误: 找不到符号
+        return this.getHandle().experiencePickUpDelay;
+                               ^
+  符号:   变量 experiencePickUpDelay
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2311: 错误: 找不到符号
+        net.minecraft.network.protocol.game.ClientboundGameEventPacket packet = new net.minecraft.network.protocol.game.ClientboundGameEventPacket(GameStateChangeS2CPacket.GAME_WON, 1.0f);
+                                                                                                                                                   ^
+  符号:   变量 GameStateChangeS2CPacket
+  位置: 类 PlayerImpl
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2319: 错误: 找不到符号
+		return !this.getHandle().isDisconnected();
+		                        ^
+  符号:   方法 isDisconnected()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2401: 错误: 找不到符号
+            net.minecraft.core.SectionPos sectionPosition = ChunkSectionPos.from(blockPosition);
+                                                            ^
+  符号:   变量 ChunkSectionPos
+  位置: 类 PlayerImpl
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2403: 错误: 找不到符号
+            sectionChanges.positions().add(ChunkSectionPos.packLocal(blockPosition));
+                                           ^
+  符号:   变量 ChunkSectionPos
+  位置: 类 PlayerImpl
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2466: 错误: 找不到符号
+        this.getHandle().updateLastActionTime();
+                        ^
+  符号:   方法 updateLastActionTime()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2499: 错误: 找不到符号
+		return Duration.ofMillis(Util.getMeasuringTimeMs() - this.getHandle().getLastActionTime());
+		                             ^
+  符号:   方法 getMeasuringTimeMs()
+  位置: 类 Util
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2541: 错误: 找不到符号
+        net.minecraft.server.level.ServerLevel world = this.getHandle().server.getWorld(this.getHandle().getSpawnPointDimension());
+                                                                                                        ^
+  符号:   方法 getSpawnPointDimension()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2542: 错误: 找不到符号
+        net.minecraft.core.BlockPos bed = this.getHandle().getSpawnPointPosition();
+                                                          ^
+  符号:   方法 getSpawnPointPosition()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2543: 错误: 找不到符号
+        if (world != null && bed != null && (spawnLoc = ServerPlayerEntity.findRespawnPosition(world, bed, this.getHandle().getSpawnAngle(), this.getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position)).isPresent()) {
+                                                        ^
+  符号:   变量 ServerPlayerEntity
+  位置: 类 PlayerImpl
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2543: 错误: 找不到符号
+        if (world != null && bed != null && (spawnLoc = ServerPlayerEntity.findRespawnPosition(world, bed, this.getHandle().getSpawnAngle(), this.getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position)).isPresent()) {
+                                                                                                                           ^
+  符号:   方法 getSpawnAngle()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2543: 错误: 找不到符号
+        if (world != null && bed != null && (spawnLoc = ServerPlayerEntity.findRespawnPosition(world, bed, this.getHandle().getSpawnAngle(), this.getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position)).isPresent()) {
+                                                                                                                                                             ^
+  符号:   方法 isSpawnForced()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2545: 错误: 找不到符号
+            return CraftLocation.toBukkit(vec, (World)world.getWorld(), this.getHandle().getSpawnAngle(), 0.0f);
+                                                           ^
+  符号:   方法 getWorld()
+  位置: 类型为ServerLevel的变量 world
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2545: 错误: 找不到符号
+            return CraftLocation.toBukkit(vec, (World)world.getWorld(), this.getHandle().getSpawnAngle(), 0.0f);
+                                                                                        ^
+  符号:   方法 getSpawnAngle()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2558: 错误: 找不到符号
+            this.getHandle().setSpawnPoint(null, null, 0.0f, override, false);
+                            ^
+  符号:   方法 setSpawnPoint(<空值>,<空值>,float,boolean,boolean)
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2560: 错误: 找不到符号
+            this.getHandle().setSpawnPoint(((WorldImpl)location.getWorld()).getHandle().getRegistryKey(), CraftLocation.toBlockPosition(location), location.getYaw(), override, false);
+                                                                                       ^
+  符号:   方法 getRegistryKey()
+  位置: 类 ServerLevel
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2588: 错误: 找不到符号
+        this.getHandle().syncedExperience = -1;
+                        ^
+  符号:   变量 syncedExperience
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2613: 错误: 找不到符号
+		return this.getHandle().getNextLevelExperience();
+		                       ^
+  符号:   方法 getNextLevelExperience()
+  位置: 类 ServerPlayer
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2718: 错误: 找不到符号
+        this.getHandle().connection.send(new net.minecraft.network.protocol.common.ClientboundServerLinksPacket(nms.getLinks()));
+                                                                                                                   ^
+  符号:   方法 getLinks()
+  位置: 类型为ServerLinks的变量 nms
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:52: 错误: 找不到符号
+        Validate.isTrue(board.getNullableObjective(name) == null, "An objective of name '" + name + "' already exists");
+                             ^
+  符号:   方法 getNullableObjective(String)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:62: 错误: 找不到符号
+        net.minecraft.world.scores.Objective nms = board.getNullableObjective(name);
+                                                        ^
+  符号:   方法 getNullableObjective(String)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:91: 错误: 找不到符号
+        net.minecraft.world.scores.Objective objective = board.getObjectiveForSlot(CardboardScoreboardTranslations.fromBukkitSlot(slot));
+                                                              ^
+  符号:   方法 getObjectiveForSlot(DisplaySlot)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:124: 错误: 找不到符号
+            board.removeScore(() -> entry, objective);
+                 ^
+  符号:   方法 removeScore(()->entry,Objective)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:131: 错误: 找不到符号
+        net.minecraft.world.scores.PlayerTeam team = board.getTeam(player.getName());
+                                                          ^
+  符号:   方法 getTeam(String)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:138: 错误: 找不到符号
+        net.minecraft.world.scores.PlayerTeam team = board.getTeam(entry);
+                                                          ^
+  符号:   方法 getTeam(String)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:145: 错误: 找不到符号
+        net.minecraft.world.scores.PlayerTeam team = board.getTeam(teamName);
+                                                          ^
+  符号:   方法 getTeam(String)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:151: 错误: 找不到符号
+        return ImmutableSet.copyOf(Iterables.transform((Collection<net.minecraft.world.scores.PlayerTeam>) this.board.getTeams(), new Function<net.minecraft.world.scores.PlayerTeam, Team>() {
+                                                                                                                     ^
+  符号:   方法 getTeams()
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:163: 错误: 找不到符号
+        Validate.isTrue(board.getTeam(name) == null, "Team name '" + name + "' is already in use");
+                             ^
+  符号:   方法 getTeam(String)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:164: 错误: 找不到符号
+        return new CardboardTeam(this, board.addTeam(name));
+                                            ^
+  符号:   方法 addTeam(String)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:170: 错误: 找不到符号
+        for (net.minecraft.world.scores.ScoreHolder holder : board.getKnownScoreHolders())
+                                                                  ^
+  符号:   方法 getKnownScoreHolders()
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:171: 错误: 找不到符号
+            players.add(Bukkit.getOfflinePlayer(holder.getNameForScoreboard()));
+                                                      ^
+  符号:   方法 getNameForScoreboard()
+  位置: 类型为ScoreHolder的变量 holder
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:178: 错误: 找不到符号
+        for (net.minecraft.world.scores.ScoreHolder entry : board.getKnownScoreHolders()) entries.add(entry.getNameForScoreboard());
+                                                                 ^
+  符号:   方法 getKnownScoreHolders()
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:178: 错误: 找不到符号
+        for (net.minecraft.world.scores.ScoreHolder entry : board.getKnownScoreHolders()) entries.add(entry.getNameForScoreboard());
+                                                                                                           ^
+  符号:   方法 getNameForScoreboard()
+  位置: 类型为ScoreHolder的变量 entry
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:185: 错误: 找不到符号
+        board.setObjectiveSlot(CardboardScoreboardTranslations.fromBukkitSlot(slot), null);
+             ^
+  符号:   方法 setObjectiveSlot(DisplaySlot,<空值>)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:75: 错误: 找不到符号
+        for(net.minecraft.world.scores.DisplaySlot nmsSlot : ScoreboardDisplaySlot.values()) {
+                                                             ^
+  符号:   变量 ScoreboardDisplaySlot
+  位置: 类 CardboardObjective
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:76: 错误: 找不到符号
+            if(board.getObjectiveForSlot(nmsSlot) == objective)
+                    ^
+  符号:   方法 getObjectiveForSlot(DisplaySlot)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:77: 错误: 找不到符号
+                board.setObjectiveSlot(nmsSlot, null);
+                     ^
+  符号:   方法 setObjectiveSlot(DisplaySlot,<空值>)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:82: 错误: 找不到符号
+            board.setObjectiveSlot(nmsSlot, objective);
+                 ^
+  符号:   方法 setObjectiveSlot(DisplaySlot,Objective)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:92: 错误: 找不到符号
+        for(net.minecraft.world.scores.DisplaySlot slot : ScoreboardDisplaySlot.values()) {
+                                                          ^
+  符号:   变量 ScoreboardDisplaySlot
+  位置: 类 CardboardObjective
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:93: 错误: 找不到符号
+            if(board.getObjectiveForSlot(slot) == objective) {
+                    ^
+  符号:   方法 getObjectiveForSlot(DisplaySlot)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:137: 错误: 找不到符号
+        if (getScoreboard().board.getNullableObjective(objective.getName()) == null)
+                                 ^
+  符号:   方法 getNullableObjective(String)
+  位置: 类型为Scoreboard的变量 board
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:191: 错误: 找不到符号
+        return this.objective.shouldDisplayAutoUpdate();
+                             ^
+  符号:   方法 shouldDisplayAutoUpdate()
+  位置: 类型为Objective的变量 objective
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:203: 错误: 找不到符号
+        net.minecraft.network.chat.numbers.NumberFormat vanilla = this.objective.getNumberFormat();
+                                                                                ^
+  符号:   方法 getNumberFormat()
+  位置: 类型为Objective的变量 objective
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardCriteria.java:20: 错误: 找不到符号
+        for (Map.Entry<?, ?> entry : ((Map<?, ?>) ScoreboardCriterion.CRITERIA).entrySet())
+                                                  ^
+  符号:   变量 ScoreboardCriterion
+  位置: 类 CardboardCriteria
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardCriteria.java:40: 错误: 找不到符号
+        return DEFAULTS.get(objective.getCriterion().getName());
+                                     ^
+  符号:   方法 getCriterion()
+  位置: 类型为Objective的变量 objective
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventory.java:52: 错误: 找不到符号
+        return getInventory().size();
+                             ^
+  符号:   方法 size()
+  位置: 接口 Container
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventory.java:57: 错误: 找不到符号
+        net.minecraft.world.item.ItemStack item = getInventory().getStack(index);
+                                                                ^
+  符号:   方法 getStack(int)
+  位置: 接口 Container
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventory.java:98: 错误: 找不到符号
+        getInventory().setStack(index, CraftItemStack.asNMSCopy(item));
+                      ^
+  符号:   方法 setStack(int,ItemStack)
+  位置: 接口 Container
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventory.java:341: 错误: 找不到符号
+        return getInventory().getMaxCountPerStack();
+                             ^
+  符号:   方法 getMaxCountPerStack()
+  位置: 接口 Container
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventory.java:393: 错误: 找不到符号
+            return inventory.size() >= 9 ? InventoryType.WORKBENCH : InventoryType.CRAFTING;
+                            ^
+  符号:   方法 size()
+  位置: 类型为Container的变量 inventory
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:35: 错误: 找不到符号
+        return asCraftMirror(getInventory().main);
+                                           ^
+  符号:   变量 main
+  位置: 类 Inventory
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:40: 错误: 找不到符号
+        return CraftItemStack.asCraftMirror(getInventory().getMainHandStack());
+                                                          ^
+  符号:   方法 getMainHandStack()
+  位置: 类 Inventory
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:50: 错误: 找不到符号
+        return CraftItemStack.asCraftMirror(getInventory().offHand.get(0));
+                                                          ^
+  符号:   变量 offHand
+  位置: 类 Inventory
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:75: 错误: 找不到符号
+        if (player.networkHandler == null) return;
+                  ^
+  符号:   变量 networkHandler
+  位置: 类型为ServerPlayer的变量 player
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:77: 错误: 找不到符号
+        if (index < PlayerInventory.getHotbarSize())
+                    ^
+  符号:   变量 PlayerInventory
+  位置: 类 CardboardPlayerInventory
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:84: 错误: 找不到符号
+        player.networkHandler.sendPacket(new net.minecraft.network.protocol.game.ClientboundContainerSetSlotPacket(player.playerScreenHandler.syncId,  player.playerScreenHandler.nextRevision(), index, CraftItemStack.asNMSCopy(item)));
+                                                                                                                         ^
+  符号:   变量 playerScreenHandler
+  位置: 类型为ServerPlayer的变量 player
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:84: 错误: 找不到符号
+        player.networkHandler.sendPacket(new net.minecraft.network.protocol.game.ClientboundContainerSetSlotPacket(player.playerScreenHandler.syncId,  player.playerScreenHandler.nextRevision(), index, CraftItemStack.asNMSCopy(item)));
+                                                                                                                                                             ^
+  符号:   变量 playerScreenHandler
+  位置: 类型为ServerPlayer的变量 player
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:84: 错误: 找不到符号
+        player.networkHandler.sendPacket(new net.minecraft.network.protocol.game.ClientboundContainerSetSlotPacket(player.playerScreenHandler.syncId,  player.playerScreenHandler.nextRevision(), index, CraftItemStack.asNMSCopy(item)));
+              ^
+  符号:   变量 networkHandler
+  位置: 类型为ServerPlayer的变量 player
+G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\library\KnotHelper.java:41: 警告: 最后一个参数使用了不准确的变量类型的 varargs 方法的非 varargs 调用; 
+            Object lb = m.invoke(null, null);
+                                       ^
+  对于 varargs 调用, 应使用 Object
+  对于非 varargs 调用, 应使用 Object[], 这样也可以抑制此警告
+注: 某些输入文件使用或覆盖了已过时的 API。
+注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+注: 某些输入文件使用或覆盖了标记为待删除的已过时 API。
+注: 有关详细信息, 请使用 -Xlint:removal 重新编译。
+注: 某些输入文件使用了未经检查或不安全的操作。
+注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+注: 某些消息已经过简化; 请使用 -Xdiags:verbose 重新编译以获得完整输出
+100 个错误
+1 个警告
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler output below.
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\library\KnotHelper.java:41: 警告: 最后一个参数使用了不准确的变量类型的 varargs 方法的非 varargs 调用; 
+              Object lb = m.invoke(null, null);
+                                         ^
+    对于 varargs 调用, 应使用 Object
+    对于非 varargs 调用, 应使用 Object[], 这样也可以抑制此警告
+  注: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+  注: 某些输入文件使用或覆盖了标记为待删除的已过时 API。
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:619: 错误: 找不到符号
+          return nms.forwardSpeed;
+                    ^
+    符号:   变量 forwardSpeed
+    位置: 类型为ServerPlayer的变量 nms
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1250: 错误: 找不到符号
+          this.getHandle().currentScreenHandler.syncState();
+                          ^
+    符号:   变量 currentScreenHandler
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1267: 错误: 找不到符号
+          getHandle().changeGameMode(net.minecraft.world.GameMode.byId(mode.getValue()));
+                                                        ^
+    符号:   类 GameMode
+    位置: 程序包 net.minecraft.world
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1471: 错误: 找不到符号
+              Optional<net.minecraft.world.phys.Vec3> spawnLoc = ServerPlayerEntity.findRespawnPosition((net.minecraft.server.level.ServerLevel) ((WorldImpl) world).getHandle(), bed, getHandle().getSpawnAngle(), getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position);
+                                                                 ^
+    符号:   变量 ServerPlayerEntity
+    位置: 类 PlayerImpl
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2189: 错误: 找不到符号
+              this.getHandle().connection.send(new net.minecraft.network.protocol.game.ClientboundGameEventPacket(GameStateChangeS2CPacket.ELDER_GUARDIAN_EFFECT, silent ? 0.0f : 1.0f));
+                                                                                                                  ^
+    符号:   变量 GameStateChangeS2CPacket
+    位置: 类 PlayerImpl
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2226: 错误: 找不到符号
+          return this.getHandle().experiencePickUpDelay;
+                                 ^
+    符号:   变量 experiencePickUpDelay
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2311: 错误: 找不到符号
+          net.minecraft.network.protocol.game.ClientboundGameEventPacket packet = new net.minecraft.network.protocol.game.ClientboundGameEventPacket(GameStateChangeS2CPacket.GAME_WON, 1.0f);
+                                                                                                                                                     ^
+    符号:   变量 GameStateChangeS2CPacket
+    位置: 类 PlayerImpl
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2401: 错误: 找不到符号
+              net.minecraft.core.SectionPos sectionPosition = ChunkSectionPos.from(blockPosition);
+                                                              ^
+    符号:   变量 ChunkSectionPos
+    位置: 类 PlayerImpl
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2403: 错误: 找不到符号
+              sectionChanges.positions().add(ChunkSectionPos.packLocal(blockPosition));
+                                             ^
+    符号:   变量 ChunkSectionPos
+    位置: 类 PlayerImpl
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2543: 错误: 找不到符号
+          if (world != null && bed != null && (spawnLoc = ServerPlayerEntity.findRespawnPosition(world, bed, this.getHandle().getSpawnAngle(), this.getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position)).isPresent()) {
+                                                          ^
+    符号:   变量 ServerPlayerEntity
+    位置: 类 PlayerImpl
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2588: 错误: 找不到符号
+          this.getHandle().syncedExperience = -1;
+                          ^
+    符号:   变量 syncedExperience
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:75: 错误: 找不到符号
+          for(net.minecraft.world.scores.DisplaySlot nmsSlot : ScoreboardDisplaySlot.values()) {
+                                                               ^
+    符号:   变量 ScoreboardDisplaySlot
+    位置: 类 CardboardObjective
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:92: 错误: 找不到符号
+          for(net.minecraft.world.scores.DisplaySlot slot : ScoreboardDisplaySlot.values()) {
+                                                            ^
+    符号:   变量 ScoreboardDisplaySlot
+    位置: 类 CardboardObjective
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardCriteria.java:20: 错误: 找不到符号
+          for (Map.Entry<?, ?> entry : ((Map<?, ?>) ScoreboardCriterion.CRITERIA).entrySet())
+                                                    ^
+    符号:   变量 ScoreboardCriterion
+    位置: 类 CardboardCriteria
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:35: 错误: 找不到符号
+          return asCraftMirror(getInventory().main);
+                                             ^
+    符号:   变量 main
+    位置: 类 Inventory
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:50: 错误: 找不到符号
+          return CraftItemStack.asCraftMirror(getInventory().offHand.get(0));
+                                                            ^
+    符号:   变量 offHand
+    位置: 类 Inventory
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:75: 错误: 找不到符号
+          if (player.networkHandler == null) return;
+                    ^
+    符号:   变量 networkHandler
+    位置: 类型为ServerPlayer的变量 player
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:77: 错误: 找不到符号
+          if (index < PlayerInventory.getHotbarSize())
+                      ^
+    符号:   变量 PlayerInventory
+    位置: 类 CardboardPlayerInventory
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:84: 错误: 找不到符号
+          player.networkHandler.sendPacket(new net.minecraft.network.protocol.game.ClientboundContainerSetSlotPacket(player.playerScreenHandler.syncId,  player.playerScreenHandler.nextRevision(), index, CraftItemStack.asNMSCopy(item)));
+                                                                                                                           ^
+    符号:   变量 playerScreenHandler
+    位置: 类型为ServerPlayer的变量 player
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:84: 错误: 找不到符号
+          player.networkHandler.sendPacket(new net.minecraft.network.protocol.game.ClientboundContainerSetSlotPacket(player.playerScreenHandler.syncId,  player.playerScreenHandler.nextRevision(), index, CraftItemStack.asNMSCopy(item)));
+                                                                                                                                                               ^
+    符号:   变量 playerScreenHandler
+    位置: 类型为ServerPlayer的变量 player
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:84: 错误: 找不到符号
+          player.networkHandler.sendPacket(new net.minecraft.network.protocol.game.ClientboundContainerSetSlotPacket(player.playerScreenHandler.syncId,  player.playerScreenHandler.nextRevision(), index, CraftItemStack.asNMSCopy(item)));
+                ^
+    符号:   变量 networkHandler
+    位置: 类型为ServerPlayer的变量 player
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1328: 错误: inventory在Player中不是公共的; 无法从外部程序包中对其进行访问
+          if (getHandle().inventory != getHandle().inventory)
+                         ^
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1328: 错误: inventory在Player中不是公共的; 无法从外部程序包中对其进行访问
+          if (getHandle().inventory != getHandle().inventory)
+                                                  ^
+  注: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+  注: 某些输入文件使用或覆盖了已过时的 API。
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:534: 错误: 方法不会覆盖或实现超类型的方法
+      @Override
+      ^
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:665: 错误: 方法不会覆盖或实现超类型的方法
+      @Override
+      ^
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1011: 错误: 方法不会覆盖或实现超类型的方法
+      @Override
+      ^
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1115: 错误: 方法不会覆盖或实现超类型的方法
+      @Override
+      ^
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1140: 错误: 方法不会覆盖或实现超类型的方法
+      @Override
+      ^
+  注: 某些输入文件使用了未经检查或不安全的操作。
+  注: 有关详细信息, 请使用 -Xlint:removal 重新编译。
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:387: 错误: 找不到符号
+          return CraftServer.server.getPlayerList().isWhitelisted(nms.getGameProfile());
+                                                   ^
+    符号:   方法 isWhitelisted(GameProfile)
+    位置: 类 DedicatedPlayerList
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:393: 错误: 找不到符号
+              nms.getServer().getPlayerList().getWhitelist().add(new net.minecraft.server.players.UserWhiteListEntry(nms.getGameProfile()));
+                                             ^
+    符号:   方法 getWhitelist()
+    位置: 类 PlayerList
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:394: 错误: 找不到符号
+          else nms.getServer().getPlayerList().getWhitelist().remove(nms.getGameProfile());
+                                              ^
+    符号:   方法 getWhitelist()
+    位置: 类 PlayerList
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:575: 错误: 找不到符号
+          return getHandle().getPlayerListName() == null ? getName() : CraftChatMessage.fromComponent(getHandle().getPlayerListName());
+                            ^
+    符号:   方法 getPlayerListName()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:575: 错误: 找不到符号
+          return getHandle().getPlayerListName() == null ? getName() : CraftChatMessage.fromComponent(getHandle().getPlayerListName());
+                                                                                                                 ^
+    符号:   方法 getPlayerListName()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:682: 错误: 找不到符号
+          ((IMixinMinecraftServer)CraftServer.server).getSaveHandler_BF().loadPlayerData(nms);
+                                                                         ^
+    符号:   方法 loadPlayerData(ServerPlayer)
+    位置: 类 PlayerDataStorage
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:689: 错误: 找不到符号
+          getHandle().useBook(org.bukkit.craftbukkit.inventory.CraftItemStack.asNMSCopy(book), net.minecraft.world.InteractionHand.MAIN_HAND);
+                     ^
+    符号:   方法 useBook(ItemStack,InteractionHand)
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:863: 错误: 找不到符号
+          ((IMixinMinecraftServer)CraftServer.server).getSaveHandler_BF().savePlayerData(nms);
+                                                                         ^
+    符号:   方法 savePlayerData(ServerPlayer)
+    位置: 类 PlayerDataStorage
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:956: 错误: 找不到符号
+          sign.getFrontText().withColor(net.minecraft.world.item.DyeColor.byId(dyeColor.getWoolData()));
+                             ^
+    符号:   方法 withColor(DyeColor)
+    位置: 类 SignText
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1245: 错误: 找不到符号
+          nms.server.getCommandManager().sendCommandTree(nms);
+                    ^
+    符号:   方法 getCommandManager()
+    位置: 类型为MinecraftServer的变量 server
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1256: 错误: 找不到符号
+          return GameMode.getByValue(getHandle().gameMode.getGameMode().getId());
+                                                         ^
+    符号:   方法 getGameMode()
+    位置: 类型为ServerPlayerGameMode的变量 gameMode
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1280: 错误: 找不到符号
+              return CraftServer.server.getPlayerList().isOperator(getProfile());
+                                                       ^
+    符号:   方法 isOperator(GameProfile)
+    位置: 类 DedicatedPlayerList
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1286: 错误: 找不到符号
+                  return CraftServer.server.getPlayerList().isOperator(gp);
+                                                           ^
+    符号:   方法 isOperator(GameProfile)
+    位置: 类 DedicatedPlayerList
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1296: 错误: 找不到符号
+               nms.server.getPlayerList().addToOperators(nms.getGameProfile());
+                                         ^
+    符号:   方法 addToOperators(GameProfile)
+    位置: 类 PlayerList
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1297: 错误: 找不到符号
+          else nms.server.getPlayerList().removeFromOperators(nms.getGameProfile());
+                                         ^
+    符号:   方法 removeFromOperators(GameProfile)
+    位置: 类 PlayerList
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1309: 错误: 找不到符号
+          if (getHealth() == 0 || entity.isRemoved() || entity.connection == null || entity.hasPassengers())
+                                                                                           ^
+    符号:   方法 hasPassengers()
+    位置: 类型为ServerPlayer的变量 entity
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1329: 错误: 找不到符号
+              getHandle().closeHandledScreen();
+                         ^
+    符号:   方法 closeHandledScreen()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1411: 错误: 找不到符号
+                  nms.getServer().getPlayerList().respawnPlayer( getHandle(), false, RemovalReason.KILLED );
+                                                 ^
+    符号:   方法 respawnPlayer(ServerPlayer,boolean,RemovalReason)
+    位置: 类 PlayerList
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1467: 错误: 找不到符号
+          World world = ((IMixinWorld)getHandle().server.getWorld(getHandle().getSpawnPointDimension())).getWorldImpl();
+                                                                             ^
+    符号:   方法 getSpawnPointDimension()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1468: 错误: 找不到符号
+          net.minecraft.core.BlockPos bed = getHandle().getSpawnPointPosition();
+                                                       ^
+    符号:   方法 getSpawnPointPosition()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1471: 错误: 找不到符号
+              Optional<net.minecraft.world.phys.Vec3> spawnLoc = ServerPlayerEntity.findRespawnPosition((net.minecraft.server.level.ServerLevel) ((WorldImpl) world).getHandle(), bed, getHandle().getSpawnAngle(), getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position);
+                                                                                                                                                                                                  ^
+    符号:   方法 getSpawnAngle()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1471: 错误: 找不到符号
+              Optional<net.minecraft.world.phys.Vec3> spawnLoc = ServerPlayerEntity.findRespawnPosition((net.minecraft.server.level.ServerLevel) ((WorldImpl) world).getHandle(), bed, getHandle().getSpawnAngle(), getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position);
+                                                                                                                                                                                                                               ^
+    符号:   方法 isSpawnForced()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1488: 错误: 找不到符号
+              getHandle().setSpawnPoint(null, null, 0, override, false);
+                         ^
+    符号:   方法 setSpawnPoint(<空值>,<空值>,int,boolean,boolean)
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1489: 错误: 找不到符号
+          } else getHandle().setSpawnPoint(((WorldImpl) location.getWorld()).getHandle().getRegistryKey(), new net.minecraft.core.BlockPos(location.getBlockX(), location.getBlockY(), location.getBlockZ()), location.getYaw(), override, false);
+                                                                                        ^
+    符号:   方法 getRegistryKey()
+    位置: 类 ServerLevel
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1813: 错误: 找不到符号
+  		return this.getHandle().connection.getLatency();
+  		                                  ^
+    符号:   方法 getLatency()
+    位置: 类型为ServerGamePacketListenerImpl的变量 connection
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1911: 错误: 找不到符号
+          return nms.gameMode.tryBreakBlock(new net.minecraft.core.BlockPos(b.getX(), b.getY(), b.getZ()));
+                             ^
+    符号:   方法 tryBreakBlock(BlockPos)
+    位置: 类型为ServerPlayerGameMode的变量 gameMode
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1980: 错误: 找不到符号
+  		net.minecraft.world.level.GameType previousGameMode = this.getHandle().gameMode.getPreviousGameMode();
+  		                                                                               ^
+    符号:   方法 getPreviousGameMode()
+    位置: 类型为ServerPlayerGameMode的变量 gameMode
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2319: 错误: 找不到符号
+  		return !this.getHandle().isDisconnected();
+  		                        ^
+    符号:   方法 isDisconnected()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2466: 错误: 找不到符号
+          this.getHandle().updateLastActionTime();
+                          ^
+    符号:   方法 updateLastActionTime()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2499: 错误: 找不到符号
+  		return Duration.ofMillis(Util.getMeasuringTimeMs() - this.getHandle().getLastActionTime());
+  		                             ^
+    符号:   方法 getMeasuringTimeMs()
+    位置: 类 Util
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2541: 错误: 找不到符号
+          net.minecraft.server.level.ServerLevel world = this.getHandle().server.getWorld(this.getHandle().getSpawnPointDimension());
+                                                                                                          ^
+    符号:   方法 getSpawnPointDimension()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2542: 错误: 找不到符号
+          net.minecraft.core.BlockPos bed = this.getHandle().getSpawnPointPosition();
+                                                            ^
+    符号:   方法 getSpawnPointPosition()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2543: 错误: 找不到符号
+          if (world != null && bed != null && (spawnLoc = ServerPlayerEntity.findRespawnPosition(world, bed, this.getHandle().getSpawnAngle(), this.getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position)).isPresent()) {
+                                                                                                                             ^
+    符号:   方法 getSpawnAngle()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2543: 错误: 找不到符号
+          if (world != null && bed != null && (spawnLoc = ServerPlayerEntity.findRespawnPosition(world, bed, this.getHandle().getSpawnAngle(), this.getHandle().isSpawnForced(), true).map(net.minecraft.server.level.ServerPlayer.RespawnPosAngle::position)).isPresent()) {
+                                                                                                                                                               ^
+    符号:   方法 isSpawnForced()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2545: 错误: 找不到符号
+              return CraftLocation.toBukkit(vec, (World)world.getWorld(), this.getHandle().getSpawnAngle(), 0.0f);
+                                                             ^
+    符号:   方法 getWorld()
+    位置: 类型为ServerLevel的变量 world
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2545: 错误: 找不到符号
+              return CraftLocation.toBukkit(vec, (World)world.getWorld(), this.getHandle().getSpawnAngle(), 0.0f);
+                                                                                          ^
+    符号:   方法 getSpawnAngle()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2558: 错误: 找不到符号
+              this.getHandle().setSpawnPoint(null, null, 0.0f, override, false);
+                              ^
+    符号:   方法 setSpawnPoint(<空值>,<空值>,float,boolean,boolean)
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2560: 错误: 找不到符号
+              this.getHandle().setSpawnPoint(((WorldImpl)location.getWorld()).getHandle().getRegistryKey(), CraftLocation.toBlockPosition(location), location.getYaw(), override, false);
+                                                                                         ^
+    符号:   方法 getRegistryKey()
+    位置: 类 ServerLevel
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2613: 错误: 找不到符号
+  		return this.getHandle().getNextLevelExperience();
+  		                       ^
+    符号:   方法 getNextLevelExperience()
+    位置: 类 ServerPlayer
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:2718: 错误: 找不到符号
+          this.getHandle().connection.send(new net.minecraft.network.protocol.common.ClientboundServerLinksPacket(nms.getLinks()));
+                                                                                                                     ^
+    符号:   方法 getLinks()
+    位置: 类型为ServerLinks的变量 nms
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:52: 错误: 找不到符号
+          Validate.isTrue(board.getNullableObjective(name) == null, "An objective of name '" + name + "' already exists");
+                               ^
+    符号:   方法 getNullableObjective(String)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:62: 错误: 找不到符号
+          net.minecraft.world.scores.Objective nms = board.getNullableObjective(name);
+                                                          ^
+    符号:   方法 getNullableObjective(String)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:91: 错误: 找不到符号
+          net.minecraft.world.scores.Objective objective = board.getObjectiveForSlot(CardboardScoreboardTranslations.fromBukkitSlot(slot));
+                                                                ^
+    符号:   方法 getObjectiveForSlot(DisplaySlot)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:124: 错误: 找不到符号
+              board.removeScore(() -> entry, objective);
+                   ^
+    符号:   方法 removeScore(()->entry,Objective)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:131: 错误: 找不到符号
+          net.minecraft.world.scores.PlayerTeam team = board.getTeam(player.getName());
+                                                            ^
+    符号:   方法 getTeam(String)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:138: 错误: 找不到符号
+          net.minecraft.world.scores.PlayerTeam team = board.getTeam(entry);
+                                                            ^
+    符号:   方法 getTeam(String)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:145: 错误: 找不到符号
+          net.minecraft.world.scores.PlayerTeam team = board.getTeam(teamName);
+                                                            ^
+    符号:   方法 getTeam(String)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:151: 错误: 找不到符号
+          return ImmutableSet.copyOf(Iterables.transform((Collection<net.minecraft.world.scores.PlayerTeam>) this.board.getTeams(), new Function<net.minecraft.world.scores.PlayerTeam, Team>() {
+                                                                                                                       ^
+    符号:   方法 getTeams()
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:163: 错误: 找不到符号
+          Validate.isTrue(board.getTeam(name) == null, "Team name '" + name + "' is already in use");
+                               ^
+    符号:   方法 getTeam(String)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:164: 错误: 找不到符号
+          return new CardboardTeam(this, board.addTeam(name));
+                                              ^
+    符号:   方法 addTeam(String)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:170: 错误: 找不到符号
+          for (net.minecraft.world.scores.ScoreHolder holder : board.getKnownScoreHolders())
+                                                                    ^
+    符号:   方法 getKnownScoreHolders()
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:171: 错误: 找不到符号
+              players.add(Bukkit.getOfflinePlayer(holder.getNameForScoreboard()));
+                                                        ^
+    符号:   方法 getNameForScoreboard()
+    位置: 类型为ScoreHolder的变量 holder
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:178: 错误: 找不到符号
+          for (net.minecraft.world.scores.ScoreHolder entry : board.getKnownScoreHolders()) entries.add(entry.getNameForScoreboard());
+                                                                   ^
+    符号:   方法 getKnownScoreHolders()
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:178: 错误: 找不到符号
+          for (net.minecraft.world.scores.ScoreHolder entry : board.getKnownScoreHolders()) entries.add(entry.getNameForScoreboard());
+                                                                                                             ^
+    符号:   方法 getNameForScoreboard()
+    位置: 类型为ScoreHolder的变量 entry
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboard.java:185: 错误: 找不到符号
+          board.setObjectiveSlot(CardboardScoreboardTranslations.fromBukkitSlot(slot), null);
+               ^
+    符号:   方法 setObjectiveSlot(DisplaySlot,<空值>)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:76: 错误: 找不到符号
+              if(board.getObjectiveForSlot(nmsSlot) == objective)
+                      ^
+    符号:   方法 getObjectiveForSlot(DisplaySlot)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:77: 错误: 找不到符号
+                  board.setObjectiveSlot(nmsSlot, null);
+                       ^
+    符号:   方法 setObjectiveSlot(DisplaySlot,<空值>)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:82: 错误: 找不到符号
+              board.setObjectiveSlot(nmsSlot, objective);
+                   ^
+    符号:   方法 setObjectiveSlot(DisplaySlot,Objective)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:93: 错误: 找不到符号
+              if(board.getObjectiveForSlot(slot) == objective) {
+                      ^
+    符号:   方法 getObjectiveForSlot(DisplaySlot)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:137: 错误: 找不到符号
+          if (getScoreboard().board.getNullableObjective(objective.getName()) == null)
+                                   ^
+    符号:   方法 getNullableObjective(String)
+    位置: 类型为Scoreboard的变量 board
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:191: 错误: 找不到符号
+          return this.objective.shouldDisplayAutoUpdate();
+                               ^
+    符号:   方法 shouldDisplayAutoUpdate()
+    位置: 类型为Objective的变量 objective
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardObjective.java:203: 错误: 找不到符号
+          net.minecraft.network.chat.numbers.NumberFormat vanilla = this.objective.getNumberFormat();
+                                                                                  ^
+    符号:   方法 getNumberFormat()
+    位置: 类型为Objective的变量 objective
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardCriteria.java:40: 错误: 找不到符号
+          return DEFAULTS.get(objective.getCriterion().getName());
+                                       ^
+    符号:   方法 getCriterion()
+    位置: 类型为Objective的变量 objective
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventory.java:52: 错误: 找不到符号
+          return getInventory().size();
+                               ^
+    符号:   方法 size()
+    位置: 接口 Container
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventory.java:57: 错误: 找不到符号
+          net.minecraft.world.item.ItemStack item = getInventory().getStack(index);
+                                                                  ^
+    符号:   方法 getStack(int)
+    位置: 接口 Container
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventory.java:98: 错误: 找不到符号
+          getInventory().setStack(index, CraftItemStack.asNMSCopy(item));
+                        ^
+    符号:   方法 setStack(int,ItemStack)
+    位置: 接口 Container
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventory.java:341: 错误: 找不到符号
+          return getInventory().getMaxCountPerStack();
+                               ^
+    符号:   方法 getMaxCountPerStack()
+    位置: 接口 Container
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventory.java:393: 错误: 找不到符号
+              return inventory.size() >= 9 ? InventoryType.WORKBENCH : InventoryType.CRAFTING;
+                              ^
+    符号:   方法 size()
+    位置: 类型为Container的变量 inventory
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardPlayerInventory.java:40: 错误: 找不到符号
+          return CraftItemStack.asCraftMirror(getInventory().getMainHandStack());
+                                                            ^
+    符号:   方法 getMainHandStack()
+    位置: 类 Inventory
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:203: 错误: PlayerImpl不是抽象的, 并且未覆盖Player中的抽象方法getFlySpeed()
+  public class PlayerImpl extends CraftHumanEntity implements Player {
+         ^
+  注: 某些消息已经过简化; 请使用 -Xdiags:verbose 重新编译以获得完整输出
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1238: 错误: 程序包net.minecraft.sound不存在
+          getHandle().connection.send(new net.minecraft.network.protocol.game.ClientboundStopSoundPacket(ResourceLocation.withDefaultNamespace(sound), category == null ? net.minecraft.sound.SoundCategory.MASTER : net.minecraft.sound.SoundCategory.valueOf(category.name())));
+                                                                                                                                                                                             ^
+  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java:1238: 错误: 程序包net.minecraft.sound不存在
+          getHandle().connection.send(new net.minecraft.network.protocol.game.ClientboundStopSoundPacket(ResourceLocation.withDefaultNamespace(sound), category == null ? net.minecraft.sound.SoundCategory.MASTER : net.minecraft.sound.SoundCategory.valueOf(category.name())));
+                                                                                                                                                                                                                                        ^
+  100 个错误
+  1 个警告
+
+* Try:
+> Check your code and dependencies to fix the compilation error(s)
+> Run with --scan to get full insights.
+
+BUILD FAILED in 1m 15s

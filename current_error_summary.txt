@@ -1,0 +1,2738 @@
+Total files with errors: 321
+Total error lines parsed: 2053
+
+Top files by error count:
+ 105  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinServerPlayNetworkHandler.java
+  92  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinEntity.java
+  75  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinPlayerManager.java
+  71  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\handler\MixinSPNH_InventoryClickEvent.java
+  63  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\WorldImpl.java
+  42  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftItemStack.java
+  35  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\data\CraftBlockData.java
+  35  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaItem.java
+  33  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\DummyGeneratorAccess.java
+  33  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinPlayer.java
+  31  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinItemStack.java
+  29  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinServerPlayerInteractionManager.java
+  26  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\adventure\CardboardAdventure.java
+  24  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinBoatItem.java
+  23  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\FakeWorldAccess.java
+  23  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinServerLoginNetworkHandler.java
+  22  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardTeam.java
+  22  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinMinecraftServer.java
+  20  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\CraftServer.java
+  20  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\entity\CraftEntityTypes.java
+  20  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftItemMetas.java
+  20  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardStructureBlock.java
+  19  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ArmorStandImpl.java
+  18  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\recipe\MixinRecipeEntry.java
+  17  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardMobspawner.java
+  16  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftItemType.java
+  16  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\CraftLegacyMaterials.java
+  16  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\recipe\RecipeInterface.java
+  15  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventoryCustom.java
+  15  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardEnchantment.java
+  14  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScore.java
+  13  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftBlock.java
+  13  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBlockProjectileSource.java
+  13  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinEndCrystalItem.java
+  12  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventoryCrafting.java
+  12  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaBlockState.java
+  12  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardMinecart.java
+  12  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\FallingBlockImpl.java
+  12  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\BlockInventoryConverter.java
+  12  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinBoatDispenserBehavior.java
+  12  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinArmorItem.java
+  11  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardJukebox.java
+  11  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardPanda.java
+  11  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\inventory\MixinPlayerInventory.java
+  10  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftBlockType.java
+  10  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\CraftChatMessage.java
+  10  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ItemEntityImpl.java
+  10  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\VillagerImpl.java
+  10  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\WolfImpl.java
+  10  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinLivingEntity.java
+  10  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinSnowballItem.java
+   9  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftBlockStates.java
+   9  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardSign.java
+   9  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardEnderdragon.java
+   9  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\util\CardboardSpawnCategory.java
+   9  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinChestBlockEntity.java
+   9  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinHopperBlockEntity.java
+   9  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinServerPlayerEntity_DeathEvent.java
+   9  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinBucketItem.java
+   9  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\screen\MixinCraftingScreenHandler.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBlockEntityState.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\CraftOfflinePlayer.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftItemFactory.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\CraftNBTTagConfigSerializer.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardEndGateway.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardFirework.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardHanging.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardLlama.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinChorusFruitItem.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinFirechargeItem.java
+   8  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinServerScoreboard.java
+   7  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\packs\CraftDataPackManager.java
+   7  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\trim\CraftTrimPattern.java
+   7  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBeacon.java
+   7  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardFurnace.java
+   7  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBrewingStand.java
+   7  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardCampfire.java
+   7  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinPiglinBrain.java
+   7  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinBlockItem.java
+   7  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinPlayerManager_ChatEvent.java
+   7  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\screen\MixinLecternScreenHandler.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\CardboardChunk.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\PaperRegistryListenerManager.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftContainer.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\entity\CraftEntitySnapshot.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaBanner.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaSkull.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftResultInventory.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardPotionEffectType.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\AdvancementProgressImpl.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBanner.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardLootableBlock.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardAbstractHorse.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardFishTropical.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinSignBlockEntity.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\inventory\MixinDoubleInventory.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinDyeItem.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinFishingRodItem.java
+   6  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinLeadItem.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardInventoryView.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftBlockState.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftRedstoneWire.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftTrapdoor.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaMap.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaSpawnEgg.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaSuspiciousStew.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\potion\CraftPotionType.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBeehive.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBell.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardLectern.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardAttributeInstance.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\TameableAnimalImpl.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardCat.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardTntCart.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardDoubleChestInventory.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinBarrelBlockEntity.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinBrewingStandBlockEntity.java
+   5  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinBlockView.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboardManager.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\PaperRegistryAccess.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftStairs.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftTripwire.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaPotion.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\RandomSourceWrapper.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\extras\BukkitChestDoubleInventory.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardCommandBlock.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardSkull.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardDragonBattle.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardPotionUtil.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\command\MinecraftCommandWrapper.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ZombieImpl.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardMinecartSH.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ChickenImpl.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardChestBlockDoubleInventory.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\CardboardChunkSnapshot.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\WorldBorderImpl.java
+   4  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinFlintAndSteelItem.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\entry\RegistryEntry.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\set\NamedRegistryKeySetImpl.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\set\PaperRegistrySets.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftBlockSupport.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftBamboo.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftPistonExtension.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftTripwireHook.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaArmor.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaArmorStand.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaBookSigned.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaCrossbow.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaEntityTag.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\trim\CraftTrimMaterial.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CraftCriteria.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\api\event\CardboardEventManager.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftDecoratedPot.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftMovingPiston.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\AnimalsImpl.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardRaider.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardWither.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\ChunkDataImpl.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\block\MixinPistonBlock.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\ai\MixinLoseJobOnSiteLossTask.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinBeehiveBlockEntity.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinBatEntity.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinExperienceOrbEntity.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\loot\MixinRandomChanceWithLootingLootCondition.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\handler\MixinSPNH_SignUpdateEvent.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinLegacyQueryHandler.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinServerHandshakeNetworkHandler.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\Registries_Bridge.java
+   3  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\util\nms\ReflectionRemapper.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\com\javazilla\bukkitfabric\interfaces\IMixinChunkHolder.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CapturedBlockState.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\WritableCraftRegistry.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\PaperRegistries.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\ServerBuildInfoImpl.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftCoralFanWallAbstract.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftIronBars.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftPiston.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftPistonMoving.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftRedstoneTorchWall.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\damage\CraftDamageEffect.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\entity\CraftEntityFactory.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\entity\CraftEntityType.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\entity\memory\CraftMemoryMapper.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\generator\structure\CraftGeneratedStructure.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\util\CraftMenuBuilder.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaBook.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardChest.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardEnderchest.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardHopper.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardPotionBrewer.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardServerListPingEvent.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\AgeableImpl.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardBat.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ThrowableProjectileImpl.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardSpellcaster.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardEvoker.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardFishHook.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardGuardian.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardPigZombie.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardShulker.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardThrownPotion.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\VillagerZombieImpl.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\tag\CraftGameEventTag.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\tag\EntityTagImpl.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\util\CardboardRayTraceResult.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\block\MixinShearsDispenserBehavior.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\ai\MixinVillagerBreedTask.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinLockableContainerBlockEntity.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinItemEntity.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinArmorStandItem.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinMinecraftItem.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinCommandManager.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinDedicatedServer.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinServerNetworkConfiguration.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\recipe\MixinIngredient.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\screen\MixinScreenHandler.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\screen\MixinScreenHandlerContext.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinServerEntityHandler.java
+   2  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinServerWorld.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\map\MapViewImpl.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\map\MapCanvasImpl.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\persistence\CraftPersistentDataContainer.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\com\javazilla\bukkitfabric\interfaces\IMixinLootContextParameters.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMerchantRecipe.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMerchant.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\com\mohistmc\banner\bukkit\nms\utils\SpigotReader.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\com\mohistmc\banner\bukkit\nms\utils\SpigotReader2.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\data\PaperEnchantmentRegistryEntry.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\data\util\Conversions.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\CraftRegistry.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\banner\CraftPatternType.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftBeetroot.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftCarrots.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftCoralDead.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftCoralFanAbstract.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftDirtSnow.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftFluids.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftPotatoes.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftRedstoneOre.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftRotatable.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftSkullPlayer.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftSkullPlayerWall.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftSnow.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftSoil.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftTallPlant.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftWitherSkullWall.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\CraftMusicInstrument.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\damage\CraftDamageSource.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\generator\structure\CraftStructure.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\generator\structure\CraftStructurePiece.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftContainer.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMenuType.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaCharge.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaEnchantedBook.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaFirework.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaKnowledgeBook.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaLeatherArmor.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\map\CraftMapCursor.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\potion\CraftPotionEffectType.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\potion\CraftPotionEffectTypeCategory.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\CraftLocation.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\CraftVoxelShape.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\adventure\NBTLegacyHoverEventSerializer.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardConduit.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardDispenser.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardDropper.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftSculkSensor.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftCrafter.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftSculkCatalyst.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftSculkShrieker.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardModdedItem.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\command\BukkitCommandWrapper.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\AbstractProjectile.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\AbstractVillagerImpl.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardChestedHorse.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardComplexPart.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardHorse.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardPhantom.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardSnowman.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardVex.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ExperienceOrbImpl.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\LightningStrikeImpl.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\MushroomImpl.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ParrotImpl.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\TridentImpl.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardMerchantInventory.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CraftInventoryJukebox.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\recipe\CardboardComplexRecipe.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\recipe\CardboardShapedRecipe.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\recipe\CardboardShapelessRecipe.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\ProfileBanList.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\tag\ItemTagImpl.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\util\LazyPlayerSet.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\block\MixinBambooSaplingBlock.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\block\MixinEndPortalBlock.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\block\MixinNetherPortalBlock.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinCreeperEntity.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinEggEntity.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinExperienceBottleEntity.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinFireworkRocketEntity.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinLeashKnotEntity.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinPlayerEntity.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinSlimeEntity.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinThrownItemEntity.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\inventory\MixinEnderChestInventory.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\inventory\MixinTraderInventory.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\loot\MixinSurvivesExplosionLootCondition.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinComponentChanges.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinServerCommandSource.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinSimplePluginManager.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinStyle.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\handler\MixinSPNH_PlayerCommandPreprocessEvent_1_18.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinClientConnection.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinServerQueryNetworkHandler.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\recipe\MixinServerRecipeBook.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\registry\MixinReloadableRegistries.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinWorld.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinServerWorldAccess.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinWorldSaveHandler.java
+   1  G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\util\nms\Ref.java
+
+
+All errors (first 30 per file):
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinServerPlayNetworkHandler.java (105 errors) ---
+  131: 找不到符号
+  151: 找不到符号
+  155: 找不到符号
+  156: 找不到符号
+  158: 找不到符号
+  160: 找不到符号
+  283: 找不到符号
+  284: 找不到符号
+  285: 找不到符号
+  286: 找不到符号
+  287: 找不到符号
+  294: 找不到符号
+  296: 找不到符号
+  301: 找不到符号
+  303: 找不到符号
+  306: 找不到符号
+  309: 找不到符号
+  309: 程序包ClientCommandC2SPacket不存在
+  315: 找不到符号
+  315: 程序包ClientCommandC2SPacket不存在
+  342: 找不到符号
+  347: 找不到符号
+  349: 找不到符号
+  350: 找不到符号
+  355: 找不到符号
+  363: 找不到符号
+  364: 找不到符号
+  366: 找不到符号
+  367: 找不到符号
+  369: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinEntity.java (92 errors) ---
+  180: 找不到符号
+  249: 找不到符号
+  258: 找不到符号
+  264: 找不到符号
+  300: 找不到符号
+  301: 找不到符号
+  302: 找不到符号
+  303: 找不到符号
+  304: 找不到符号
+  305: 找不到符号
+  306: 找不到符号
+  307: 找不到符号
+  309: 找不到符号
+  310: 找不到符号
+  312: 找不到符号
+  314: 找不到符号
+  315: 找不到符号
+  316: 找不到符号
+  317: 找不到符号
+  318: 找不到符号
+  320: 找不到符号
+  321: 找不到符号
+  322: 找不到符号
+  323: 找不到符号
+  324: 找不到符号
+  327: 找不到符号
+  328: 找不到符号
+  329: 找不到符号
+  330: 找不到符号
+  332: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinPlayerManager.java (75 errors) ---
+  123: 找不到符号
+  124: 找不到符号
+  125: 找不到符号
+  128: 找不到符号
+  133: 找不到符号
+  138: 找不到符号
+  141: 找不到符号
+  144: 找不到符号
+  148: 找不到符号
+  149: 找不到符号
+  154: 找不到符号
+  158: 找不到符号
+  159: 找不到符号
+  167: 找不到符号
+  172: 找不到符号
+  173: 找不到符号
+  194: 无法将类 PlayerList中的方法 broadcast应用到给定类型;
+  204: 找不到符号
+  208: 找不到符号
+  210: 找不到符号
+  226: 找不到符号
+  230: 找不到符号
+  239: 找不到符号
+  247: 找不到符号
+  256: 找不到符号
+  260: 找不到符号
+  264: 找不到符号
+  266: channel 在 Connection 中是 private 访问控制
+  268: 找不到符号
+  273: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\handler\MixinSPNH_InventoryClickEvent.java (71 errors) ---
+  43: 找不到符号
+  50: 找不到符号
+  54: 找不到符号
+  57: 找不到符号
+  63: 找不到符号
+  65: 找不到符号
+  67: 找不到符号
+  69: 找不到符号
+  70: 找不到符号
+  71: 找不到符号
+  72: 找不到符号
+  75: 找不到符号
+  77: 找不到符号
+  78: 找不到符号
+  81: 找不到符号
+  83: 找不到符号
+  85: 找不到符号
+  86: 找不到符号
+  89: 找不到符号
+  90: 找不到符号
+  91: 找不到符号
+  92: 找不到符号
+  101: 找不到符号
+  103: 找不到符号
+  105: 找不到符号
+  115: 找不到符号
+  117: 找不到符号
+  120: 找不到符号
+  121: 找不到符号
+  124: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\WorldImpl.java (63 errors) ---
+  2375: 对BlockState的引用不明确
+  2399: 对BlockState的引用不明确
+  2405: 对BlockState的引用不明确
+  2564: 对BlockState的引用不明确
+  109: BlockState的 single-type-import 已定义具有相同简名的类型
+  189: BlockState的 single-type-import 已定义具有相同简名的类型
+  250: WorldImpl不是抽象的, 并且未覆盖World中的抽象方法<T>spawnArrow(Location,Vector,float,float,Class<T>)
+  316: 找不到符号
+  336: 找不到符号
+  366: pickupDelay 在 ItemEntity 中是 private 访问控制
+  554: 找不到符号
+  555: 找不到符号
+  558: 找不到符号
+  557: 找不到符号
+  584: 找不到符号
+  868: 找不到符号
+  988: 无法将类 Biome中的方法 getTemperature应用到给定类型;
+  1089: 找不到符号
+  1107: 找不到符号
+  1144: 找不到符号
+  1201: 找不到符号
+  1204: 找不到符号
+  1227: 找不到符号
+  1292: 找不到符号
+  1291: 找不到符号
+  1352: 找不到符号
+  1353: 找不到符号
+  1430: 找不到符号
+  1433: 找不到符号
+  1434: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftItemStack.java (42 errors) ---
+  84: 无法取消引用int
+  154: item 在 ItemStack 中是 private 访问控制
+  177: 找不到符号
+  182: 找不到符号
+  187: 找不到符号
+  240: 找不到符号
+  307: 找不到符号
+  308: 找不到符号
+  312: 找不到符号
+  317: 找不到符号
+  347: 找不到符号
+  386: 找不到符号
+  389: 找不到符号
+  405: 找不到符号
+  429: 找不到符号
+  437: 找不到符号
+  440: 找不到符号
+  446: 找不到符号
+  449: 找不到符号
+  452: 找不到符号
+  455: 找不到符号
+  458: 找不到符号
+  492: 找不到符号
+  574: 找不到符号
+  577: 找不到符号
+  580: 找不到符号
+  684: 找不到符号
+  687: 找不到符号
+  691: 找不到符号
+  695: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\data\CraftBlockData.java (35 errors) ---
+  112: 找不到符号
+  128: 找不到符号
+  286: 不兼容的类型: Comparable无法转换为CAP#1
+  286: 对于collect(Collector<CharSequence,CAP#1,String>), 找不到合适的方法
+  401: 找不到符号
+  407: 找不到符号
+  415: 找不到符号
+  427: 找不到符号
+  429: 找不到符号
+  431: 找不到符号
+  435: 找不到符号
+  446: 找不到符号
+  455: 找不到符号
+  471: 找不到符号
+  472: 找不到符号
+  473: 找不到符号
+  475: 找不到符号
+  482: 找不到符号
+  484: 找不到符号
+  485: 找不到符号
+  489: 找不到符号
+  495: 找不到符号
+  496: 找不到符号
+  499: 找不到符号
+  500: 找不到符号
+  502: 找不到符号
+  511: 找不到符号
+  516: 找不到符号
+  517: 找不到符号
+  518: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaItem.java (35 errors) ---
+  432: 找不到符号
+  587: 找不到符号
+  590: 找不到符号
+  725: 找不到符号
+  727: 找不到符号
+  839: 找不到符号
+  870: 找不到符号
+  948: 找不到符号
+  959: 找不到符号
+  960: 找不到符号
+  990: 找不到符号
+  1082: 程序包net.minecraft.world.entity.attribute不存在
+  1153: 程序包AttributeModifiersComponent不存在
+  1157: 程序包AttributeModifiersComponent不存在
+  1171: 找不到符号
+  1298: 找不到符号
+  1374: 找不到符号
+  1430: 找不到符号
+  1446: 找不到符号
+  1478: 找不到符号
+  1647: 找不到符号
+  2202: 找不到符号
+  2204: 找不到符号
+  2206: 找不到符号
+  2334: 不兼容的类型: TextComponent无法转换为Component
+  2342: 不兼容的类型: TextComponent无法转换为Component
+  2355: 找不到符号
+  2610: 找不到符号
+  2734: 找不到符号
+  2735: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\DummyGeneratorAccess.java (33 errors) ---
+  46: DummyGeneratorAccess不是抽象的, 并且未覆盖ServerLevelAccessor中的抽象方法getLevel()
+  58: 方法不会覆盖或实现超类型的方法
+  63: 方法不会覆盖或实现超类型的方法
+  68: 方法不会覆盖或实现超类型的方法
+  70: 找不到符号
+  73: 方法不会覆盖或实现超类型的方法
+  77: 方法不会覆盖或实现超类型的方法
+  79: 找不到符号
+  82: 方法不会覆盖或实现超类型的方法
+  87: 方法不会覆盖或实现超类型的方法
+  97: 方法不会覆盖或实现超类型的方法
+  117: 方法不会覆盖或实现超类型的方法
+  125: 方法不会覆盖或实现超类型的方法
+  130: 方法不会覆盖或实现超类型的方法
+  135: 方法不会覆盖或实现超类型的方法
+  150: 方法不会覆盖或实现超类型的方法
+  155: 方法不会覆盖或实现超类型的方法
+  160: 方法不会覆盖或实现超类型的方法
+  165: 方法不会覆盖或实现超类型的方法
+  175: 方法不会覆盖或实现超类型的方法
+  180: 方法不会覆盖或实现超类型的方法
+  185: 方法不会覆盖或实现超类型的方法
+  190: 方法不会覆盖或实现超类型的方法
+  195: 方法不会覆盖或实现超类型的方法
+  207: 找不到符号
+  212: 找不到符号
+  232: 方法不会覆盖或实现超类型的方法
+  237: 方法不会覆盖或实现超类型的方法
+  242: 方法不会覆盖或实现超类型的方法
+  252: 方法不会覆盖或实现超类型的方法
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinPlayer.java (33 errors) ---
+  147: 找不到符号
+  169: 找不到符号
+  170: 找不到符号
+  201: inventory在Player中不是公共的; 无法从外部程序包中对其进行访问
+  210: 找不到符号
+  212: 找不到符号
+  220: 找不到符号
+  223: 找不到符号
+  222: 找不到符号
+  225: 找不到符号
+  376: inventory在Player中不是公共的; 无法从外部程序包中对其进行访问
+  376: 无法将类 Object中的方法 clone应用到给定类型;
+  378: 找不到符号
+  385: 找不到符号
+  386: inventory在Player中不是公共的; 无法从外部程序包中对其进行访问
+  386: 无法将类 Object中的方法 clone应用到给定类型;
+  392: enderChestInventory 在 Player 中是 protected 访问控制
+  393: DATA_PLAYER_MODE_CUSTOMISATION 在 Player 中是 protected 访问控制
+  394: 找不到符号
+  395: 找不到符号
+  396: 找不到符号
+  399: 找不到符号
+  407: 找不到符号
+  412: 找不到符号
+  437: 找不到符号
+  439: unsetRemoved() 在 Entity 中是 protected 访问控制
+  441: 找不到符号
+  442: 无法将类 ServerPlayer中的方法 findRespawnPositionAndUseSpawnBlock应用到给定类型;
+  446: 找不到符号
+  447: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinItemStack.java (31 errors) ---
+  60: 找不到符号
+  77: 找不到符号
+  78: 找不到符号
+  79: 找不到符号
+  85: 找不到符号
+  99: 找不到符号
+  118: 找不到符号
+  118: 程序包Criteria不存在
+  121: 找不到符号
+  122: 找不到符号
+  133: 找不到符号
+  149: 找不到符号
+  150: 找不到符号
+  151: abilities 在 Player 中是 private 访问控制
+  151: 找不到符号
+  154: 找不到符号
+  156: 找不到符号
+  159: 找不到符号
+  161: 找不到符号
+  162: 找不到符号
+  163: 找不到符号
+  164: 找不到符号
+  165: 找不到符号
+  167: 找不到符号
+  171: 找不到符号
+  172: 找不到符号
+  174: 找不到符号
+  176: 找不到符号
+  181: 找不到符号
+  182: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinServerPlayerInteractionManager.java (29 errors) ---
+  86: 找不到符号
+  91: 不兼容的类型: Direction无法转换为Vec3i
+  91: 找不到符号
+  93: 找不到符号
+  96: 找不到符号
+  106: 找不到符号
+  118: 找不到符号
+  122: 找不到符号
+  124: 找不到符号
+  165: 找不到符号
+  169: 找不到符号
+  180: 找不到符号
+  184: 不兼容的类型: Direction无法转换为Vec3i
+  184: 找不到符号
+  189: 找不到符号
+  229: 找不到符号
+  236: 找不到符号
+  243: 找不到符号
+  244: 找不到符号
+  251: 找不到符号
+  254: 找不到符号
+  259: 找不到符号
+  260: 找不到符号
+  266: 找不到符号
+  268: 找不到符号
+  294: 找不到符号
+  296: 找不到符号
+  298: 找不到符号
+  299: 程序包Criteria不存在
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\adventure\CardboardAdventure.java (26 errors) ---
+  55: 找不到符号
+  104: 无法使用 type-use 批注 @org.checkerframework.checker.nullness.qual.NonNull 来批注确定作用域结构
+  113: 无法使用 type-use 批注 @org.checkerframework.checker.nullness.qual.NonNull 来批注确定作用域结构
+  106: 找不到符号
+  119: 找不到符号
+  128: 找不到符号
+  135: 找不到符号
+  171: 找不到符号
+  198: 找不到符号
+  278: 找不到符号
+  282: 找不到符号
+  279: 找不到符号
+  315: 找不到符号
+  317: 找不到符号
+  319: 找不到符号
+  321: 找不到符号
+  323: 找不到符号
+  325: 找不到符号
+  327: 找不到符号
+  329: 找不到符号
+  331: 找不到符号
+  333: 找不到符号
+  361: 找不到符号
+  364: 找不到符号
+  368: 找不到符号
+  373: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinBoatItem.java (24 errors) ---
+  68: 找不到符号
+  81: 找不到符号
+  82: 找不到符号
+  84: 找不到符号
+  86: 找不到符号
+  88: 不兼容的类型: double无法转换为Vec3
+  90: 找不到符号
+  93: 找不到符号
+  95: 找不到符号
+  102: 找不到符号
+  105: 找不到符号
+  111: 找不到符号
+  112: 找不到符号
+  113: 找不到符号
+  115: 找不到符号
+  116: 找不到符号
+  117: 找不到符号
+  119: 找不到符号
+  120: 找不到符号
+  123: 找不到符号
+  124: 找不到符号
+  128: 找不到符号
+  129: 找不到符号
+  132: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\FakeWorldAccess.java (23 errors) ---
+  62: FakeWorldAccess不是抽象的, 并且未覆盖LevelAccessor中的抽象方法levelEvent(Player,int,BlockPos,int)
+  69: 方法不会覆盖或实现超类型的方法
+  74: 方法不会覆盖或实现超类型的方法
+  79: 方法不会覆盖或实现超类型的方法
+  84: 方法不会覆盖或实现超类型的方法
+  89: 方法不会覆盖或实现超类型的方法
+  109: 方法不会覆盖或实现超类型的方法
+  114: 方法不会覆盖或实现超类型的方法
+  119: 方法不会覆盖或实现超类型的方法
+  129: 方法不会覆盖或实现超类型的方法
+  144: 方法不会覆盖或实现超类型的方法
+  149: 方法不会覆盖或实现超类型的方法
+  154: 方法不会覆盖或实现超类型的方法
+  161: 方法不会覆盖或实现超类型的方法
+  171: 方法不会覆盖或实现超类型的方法
+  176: 方法不会覆盖或实现超类型的方法
+  201: 方法不会覆盖或实现超类型的方法
+  206: 方法不会覆盖或实现超类型的方法
+  216: 方法不会覆盖或实现超类型的方法
+  221: 方法不会覆盖或实现超类型的方法
+  226: 方法不会覆盖或实现超类型的方法
+  233: 方法不会覆盖或实现超类型的方法
+  269: 方法不会覆盖或实现超类型的方法
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinServerLoginNetworkHandler.java (23 errors) ---
+  132: 找不到符号
+  136: 找不到符号
+  137: 找不到符号
+  138: 找不到符号
+  139: 找不到符号
+  143: 找不到符号
+  158: 找不到符号
+  162: 找不到符号
+  171: 找不到符号
+  185: 找不到符号
+  186: 找不到符号
+  196: 找不到符号
+  198: 找不到符号
+  235: 找不到符号
+  295: 找不到符号
+  297: 找不到符号
+  299: 找不到符号
+  408: 找不到符号
+  434: 找不到符号
+  455: 找不到符号
+  456: 找不到符号
+  464: 找不到符号
+  465: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardTeam.java (22 errors) ---
+  62: 找不到符号
+  71: 找不到符号
+  78: 找不到符号
+  87: 找不到符号
+  108: 找不到符号
+  115: 找不到符号
+  122: 找不到符号
+  129: 找不到符号
+  136: 找不到符号
+  143: 找不到符号
+  151: 找不到符号
+  162: 找不到符号
+  172: 找不到符号
+  186: 找不到符号
+  200: 找不到符号
+  204: 找不到符号
+  220: 找不到符号
+  227: 找不到符号
+  236: 找不到符号
+  238: 找不到符号
+  297: 找不到符号
+  423: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinMinecraftServer.java (22 errors) ---
+  149: 找不到符号
+  162: commands 在 ReloadableServerResources 中是 private 访问控制
+  194: 找不到符号
+  201: 找不到符号
+  253: 找不到符号
+  258: 找不到符号
+  316: 找不到符号
+  317: 找不到符号
+  319: 无法将接口 ChunkProgressListener中的方法 start应用到给定类型;
+  320: 找不到符号
+  323: 找不到符号
+  324: 找不到符号
+  326: 找不到符号
+  335: 找不到符号
+  337: 找不到符号
+  345: 找不到符号
+  364: 找不到符号
+  365: 找不到符号
+  371: 找不到符号
+  430: 找不到符号
+  433: 找不到符号
+  436: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\CraftServer.java (20 errors) ---
+  108: 找不到符号
+  350: CraftServer不是抽象的, 并且未覆盖Server中的抽象方法getWorlds()
+  1025: 找不到符号
+  1042: 找不到符号
+  1045: 找不到符号
+  1054: 找不到符号
+  1058: 找不到符号
+  1059: 找不到符号
+  1222: 不兼容的类型: Factory 不是函数接口
+  1264: 找不到符号
+  1295: playerDir 在 PlayerDataStorage 中是 private 访问控制
+  1625: 方法不会覆盖或实现超类型的方法
+  1725: 方法不会覆盖或实现超类型的方法
+  1750: 找不到符号
+  1760: 找不到符号
+  1997: 找不到符号
+  2215: <匿名org.bukkit.craftbukkit.CraftServer$7>不是抽象的, 并且未覆盖AbstractContainerMenu中的抽象方法stillValid(Player)
+  2222: 方法不会覆盖或实现超类型的方法
+  2415: 方法不会覆盖或实现超类型的方法
+  2608: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\entity\CraftEntityTypes.java (20 errors) ---
+  192: 找不到符号
+  194: 找不到符号
+  195: 找不到符号
+  197: 找不到符号
+  198: 找不到符号
+  204: 找不到符号
+  207: 找不到符号
+  259: 找不到符号
+  262: 不兼容的类型: Direction无法转换为Vec3i
+  263: 找不到符号
+  270: 找不到符号
+  271: 找不到符号
+  293: 找不到符号
+  294: 找不到符号
+  295: 找不到符号
+  325: 找不到符号
+  326: 找不到符号
+  328: 找不到符号
+  329: 找不到符号
+  330: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftItemMetas.java (20 errors) ---
+  38: 找不到符号
+  39: 找不到符号
+  43: 找不到符号
+  44: 找不到符号
+  48: 找不到符号
+  49: 找不到符号
+  59: 找不到符号
+  63: 找不到符号
+  67: 找不到符号
+  71: 找不到符号
+  75: 找不到符号
+  79: 找不到符号
+  83: 找不到符号
+  87: 找不到符号
+  91: 找不到符号
+  95: 找不到符号
+  99: 找不到符号
+  113: 找不到符号
+  117: 找不到符号
+  121: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardStructureBlock.java (20 errors) ---
+  44: 找不到符号
+  49: 找不到符号
+  54: author 在 StructureBlockEntity 中是 private 访问控制
+  59: author 在 StructureBlockEntity 中是 private 访问控制
+  64: author 在 StructureBlockEntity 中是 private 访问控制
+  69: 找不到符号
+  74: 找不到符号
+  79: 找不到符号
+  89: mirror 在 StructureBlockEntity 中是 private 访问控制
+  89: 找不到符号
+  99: 找不到符号
+  109: 找不到符号
+  124: 找不到符号
+  134: 找不到符号
+  139: showBoundingBox 在 StructureBlockEntity 中是 private 访问控制
+  144: 找不到符号
+  149: integrity 在 StructureBlockEntity 中是 private 访问控制
+  159: seed 在 StructureBlockEntity 中是 private 访问控制
+  169: 找不到符号
+  174: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ArmorStandImpl.java (19 errors) ---
+  104: 找不到符号
+  109: 找不到符号
+  114: 找不到符号
+  119: 找不到符号
+  124: 找不到符号
+  129: 找不到符号
+  134: 找不到符号
+  139: 找不到符号
+  144: 找不到符号
+  149: 找不到符号
+  154: 找不到符号
+  159: 找不到符号
+  164: 找不到符号
+  176: 找不到符号
+  191: 找不到符号
+  211: 找不到符号
+  212: 找不到符号
+  213: 找不到符号
+  432: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\recipe\MixinRecipeEntry.java (18 errors) ---
+  42: 找不到符号
+  47: experience 在 AbstractCookingRecipe 中是 protected 访问控制
+  48: group 在 AbstractCookingRecipe 中是 protected 访问控制
+  52: 找不到符号
+  57: experience 在 AbstractCookingRecipe 中是 protected 访问控制
+  58: group 在 AbstractCookingRecipe 中是 protected 访问控制
+  62: 找不到符号
+  64: group在ShapedRecipe中不是公共的; 无法从外部程序包中对其进行访问
+  115: 找不到符号
+  117: group在ShapelessRecipe中不是公共的; 无法从外部程序包中对其进行访问
+  122: 找不到符号
+  127: experience 在 AbstractCookingRecipe 中是 protected 访问控制
+  128: group 在 AbstractCookingRecipe 中是 protected 访问控制
+  132: 找不到符号
+  137: experience 在 AbstractCookingRecipe 中是 protected 访问控制
+  138: group 在 AbstractCookingRecipe 中是 protected 访问控制
+  142: 找不到符号
+  148: group 在 SingleItemRecipe 中是 protected 访问控制
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardMobspawner.java (17 errors) ---
+  66: 找不到符号
+  67: 找不到符号
+  84: 找不到符号
+  89: 找不到符号
+  94: 找不到符号
+  99: 找不到符号
+  104: 找不到符号
+  109: 找不到符号
+  114: 找不到符号
+  119: 找不到符号
+  124: 找不到符号
+  129: 找不到符号
+  134: 找不到符号
+  139: 找不到符号
+  144: 找不到符号
+  149: 找不到符号
+  226: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftItemType.java (16 errors) ---
+  210: 找不到符号
+  214: 找不到符号
+  218: 找不到符号
+  222: 找不到符号
+  227: 找不到符号
+  231: 找不到符号
+  236: 找不到符号
+  240: 找不到符号
+  251: 找不到符号
+  256: 找不到符号
+  258: 找不到符号
+  260: 程序包AttributeModifiersComponent不存在
+  275: 找不到符号
+  280: 找不到符号
+  292: 找不到符号
+  297: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\CraftLegacyMaterials.java (16 errors) ---
+  75: 找不到符号
+  104: 找不到符号
+  106: 找不到符号
+  235: 找不到符号
+  291: 找不到符号
+  301: 找不到符号
+  302: 找不到符号
+  308: 找不到符号
+  311: 找不到符号
+  312: 找不到符号
+  317: 找不到符号
+  327: 找不到符号
+  330: 找不到符号
+  359: 找不到符号
+  368: 找不到符号
+  375: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\recipe\RecipeInterface.java (16 errors) ---
+  26: 对于Ingredient(Stream<Object>), 找不到合适的构造器
+  26: 程序包net.minecraft.recipe.Ingredient不存在
+  28: 对于Ingredient(Stream<Object>), 找不到合适的构造器
+  28: 程序包net.minecraft.recipe.Ingredient不存在
+  29: 不兼容的类型: Ingredient无法转换为IIngredient
+  32: 找不到符号
+  33: 找不到符号
+  38: 找不到符号
+  39: 找不到符号
+  40: 不兼容的类型: Ingredient无法转换为IIngredient
+  41: 找不到符号
+  42: 找不到符号
+  45: 找不到符号
+  46: 找不到符号
+  53: 程序包net.minecraft.recipe.book不存在
+  61: 程序包net.minecraft.recipe.book不存在
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventoryCustom.java (15 errors) ---
+  63: 找不到符号
+  70: 方法不会覆盖或实现超类型的方法
+  75: 方法不会覆盖或实现超类型的方法
+  80: 方法不会覆盖或实现超类型的方法
+  90: 找不到符号
+  96: 方法不会覆盖或实现超类型的方法
+  106: 找不到符号
+  111: 方法不会覆盖或实现超类型的方法
+  128: 方法不会覆盖或实现超类型的方法
+  131: 方法不会覆盖或实现超类型的方法
+  165: 方法不会覆盖或实现超类型的方法
+  170: 方法不会覆盖或实现超类型的方法
+  174: 方法不会覆盖或实现超类型的方法
+  178: 方法不会覆盖或实现超类型的方法
+  205: 方法不会覆盖或实现超类型的方法
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardEnchantment.java (15 errors) ---
+  59: 找不到符号
+  95: 找不到符号
+  105: 找不到符号
+  110: 找不到符号
+  115: 找不到符号
+  161: 程序包net.minecraft.enchantment不存在
+  166: 程序包net.minecraft.enchantment不存在
+  187: 找不到符号
+  192: 找不到符号
+  197: 找不到符号
+  232: 找不到符号
+  237: 找不到符号
+  251: 找不到符号
+  289: 找不到符号
+  308: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScore.java (14 errors) ---
+  30: 找不到符号
+  35: 找不到符号
+  47: 找不到符号
+  48: 找不到符号
+  50: 找不到符号
+  59: 找不到符号
+  65: 找不到符号
+  66: 找不到符号
+  87: 找不到符号
+  95: 找不到符号
+  97: 找不到符号
+  104: 找不到符号
+  108: 找不到符号
+  115: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftBlock.java (13 errors) ---
+  151: 找不到符号
+  191: 找不到符号
+  195: 找不到符号
+  198: 找不到符号
+  211: 找不到符号
+  215: 找不到符号
+  217: 找不到符号
+  485: 找不到符号
+  582: 找不到符号
+  670: 找不到符号
+  675: 找不到符号
+  709: 找不到符号
+  757: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBlockProjectileSource.java (13 errors) ---
+  51: 找不到符号
+  97: 找不到符号
+  98: 找不到符号
+  99: 找不到符号
+  100: 找不到符号
+  101: 找不到符号
+  103: 找不到符号
+  104: 找不到符号
+  106: 找不到符号
+  109: 找不到符号
+  112: 找不到符号
+  114: 找不到符号
+  115: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinEndCrystalItem.java (13 errors) ---
+  32: 找不到符号
+  33: 找不到符号
+  36: 找不到符号
+  38: 找不到符号
+  39: 找不到符号
+  43: 找不到符号
+  46: 找不到符号
+  52: 找不到符号
+  53: 找不到符号
+  54: 找不到符号
+  55: 无法将类 EndDragonFight中的方法 respawnDragon应用到给定类型;
+  57: 找不到符号
+  58: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftInventoryCrafting.java (12 errors) ---
+  31: 找不到符号
+  64: 找不到符号
+  65: 找不到符号
+  68: 找不到符号
+  75: 找不到符号
+  76: 找不到符号
+  77: 找不到符号
+  87: 找不到符号
+  94: 找不到符号
+  95: 找不到符号
+  97: 找不到符号
+  98: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaBlockState.java (12 errors) ---
+  81: 找不到符号
+  87: 找不到符号
+  88: 找不到符号
+  114: 找不到符号
+  115: 找不到符号
+  118: 找不到符号
+  205: 找不到符号
+  215: 找不到符号
+  236: 找不到符号
+  239: TrackedDataComponentMap不是抽象的, 并且未覆盖DataComponentMap中的抽象方法keySet()
+  254: 方法不会覆盖或实现超类型的方法
+  256: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardMinecart.java (12 errors) ---
+  27: 找不到符号
+  32: 找不到符号
+  84: 找不到符号
+  87: 找不到符号
+  88: 找不到符号
+  96: 找不到符号
+  99: 找不到符号
+  100: 找不到符号
+  106: 找不到符号
+  112: 找不到符号
+  118: 找不到符号
+  123: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\FallingBlockImpl.java (12 errors) ---
+  61: hurtEntities 在 FallingBlockEntity 中是 private 访问控制
+  66: hurtEntities 在 FallingBlockEntity 中是 private 访问控制
+  74: 找不到符号
+  103: 找不到符号
+  109: 找不到符号
+  115: 找不到符号
+  123: 找不到符号
+  146: 找不到符号
+  147: 找不到符号
+  148: 找不到符号
+  156: 找不到符号
+  164: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\BlockInventoryConverter.java (12 errors) ---
+  38: 找不到符号
+  50: 找不到符号
+  51: 找不到符号
+  58: 找不到符号
+  72: 找不到符号
+  79: 找不到符号
+  92: 找不到符号
+  99: 找不到符号
+  106: 找不到符号
+  113: 找不到符号
+  120: 找不到符号
+  127: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinBoatDispenserBehavior.java (12 errors) ---
+  48: 找不到符号
+  49: 找不到符号
+  50: 找不到符号
+  51: 找不到符号
+  52: 找不到符号
+  53: 不兼容的类型: Direction无法转换为Vec3i
+  74: 找不到符号
+  79: 找不到符号
+  82: 找不到符号
+  83: 找不到符号
+  92: 找不到符号
+  93: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinArmorItem.java (12 errors) ---
+  39: 找不到符号
+  39: 不兼容的类型: Direction无法转换为Vec3i
+  40: 找不到符号
+  40: 程序包EntityPredicates不存在
+  46: 找不到符号
+  49: 找不到符号
+  58: 找不到符号
+  63: 找不到符号
+  66: 找不到符号
+  67: 找不到符号
+  75: 找不到符号
+  76: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardJukebox.java (11 errors) ---
+  48: 找不到符号
+  67: 找不到符号
+  74: 找不到符号
+  75: 找不到符号
+  80: 找不到符号
+  90: 找不到符号
+  91: 找不到符号
+  104: 找不到符号
+  122: 找不到符号
+  133: 找不到符号
+  137: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardPanda.java (11 errors) ---
+  67: 找不到符号
+  84: 找不到符号
+  111: 找不到符号
+  116: 找不到符号
+  121: 找不到符号
+  126: 找不到符号
+  131: 找不到符号
+  143: 找不到符号
+  148: 找不到符号
+  153: 找不到符号
+  160: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\inventory\MixinPlayerInventory.java (11 errors) ---
+  30: 找不到符号
+  35: 找不到符号
+  40: 找不到符号
+  65: 找不到符号
+  71: 找不到符号
+  72: 找不到符号
+  75: 找不到符号
+  76: 找不到符号
+  79: 找不到符号
+  80: 找不到符号
+  81: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftBlockType.java (10 errors) ---
+  104: 找不到符号
+  164: 找不到符号
+  168: 找不到符号
+  173: 找不到符号
+  177: 找不到符号
+  187: 找不到符号
+  205: 找不到符号
+  209: 找不到符号
+  213: 找不到符号
+  225: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\CraftChatMessage.java (10 errors) ---
+  99: 找不到符号
+  136: 找不到符号
+  139: 找不到符号
+  148: strikethrough在Style中不是公共的; 无法从外部程序包中对其进行访问
+  154: obfuscated在Style中不是公共的; 无法从外部程序包中对其进行访问
+  184: 找不到符号
+  196: 找不到符号
+  200: 找不到符号
+  224: 找不到符号
+  372: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ItemEntityImpl.java (10 errors) ---
+  33: 找不到符号
+  38: 找不到符号
+  43: pickupDelay 在 ItemEntity 中是 private 访问控制
+  48: pickupDelay 在 ItemEntity 中是 private 访问控制
+  68: 找不到符号
+  74: 找不到符号
+  79: 找不到符号
+  84: 找不到符号
+  89: 找不到符号
+  94: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\VillagerImpl.java (10 errors) ---
+  192: 找不到符号
+  203: 找不到符号
+  214: 找不到符号
+  219: 找不到符号
+  225: 找不到符号
+  235: 找不到符号
+  238: 找不到符号
+  245: 找不到符号
+  318: 程序包TradeOffers不存在
+  320: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\WolfImpl.java (10 errors) ---
+  22: 找不到符号
+  28: 找不到符号
+  29: 找不到符号
+  51: 找不到符号
+  56: 找不到符号
+  61: 找不到符号
+  71: 找不到符号
+  90: 找不到符号
+  104: 找不到符号
+  106: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinLivingEntity.java (10 errors) ---
+  62: 找不到符号
+  72: 找不到符号
+  73: 找不到符号
+  87: 找不到符号
+  89: 找不到符号
+  90: 找不到符号
+  91: 找不到符号
+  98: 找不到符号
+  110: 找不到符号
+  112: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinSnowballItem.java (10 errors) ---
+  31: 找不到符号
+  32: 找不到符号
+  35: 找不到符号
+  36: 找不到符号
+  40: 找不到符号
+  43: 找不到符号
+  44: 找不到符号
+  45: 找不到符号
+  46: 找不到符号
+  48: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftBlockStates.java (9 errors) ---
+  62: 找不到符号
+  98: 找不到符号
+  137: 找不到符号
+  141: 找不到符号
+  146: 找不到符号
+  152: 找不到符号
+  156: 找不到符号
+  162: 找不到符号
+  272: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardSign.java (9 errors) ---
+  95: 找不到符号
+  110: 找不到符号
+  143: 找不到符号
+  148: 找不到符号
+  199: 找不到符号
+  200: 找不到符号
+  219: 找不到符号
+  226: 找不到符号
+  232: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardEnderdragon.java (9 errors) ---
+  36: 找不到符号
+  58: 找不到符号
+  67: 找不到符号
+  71: 找不到符号
+  81: 找不到符号
+  86: 找不到符号
+  227: 找不到符号
+  234: 找不到符号
+  239: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\util\CardboardSpawnCategory.java (9 errors) ---
+  62: 找不到符号
+  63: 找不到符号
+  64: 找不到符号
+  65: 找不到符号
+  66: 找不到符号
+  67: 找不到符号
+  68: 找不到符号
+  69: 找不到符号
+  70: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinChestBlockEntity.java (9 errors) ---
+  72: 找不到符号
+  73: x 在 Vec3i 中是 private 访问控制
+  73: y 在 Vec3i 中是 private 访问控制
+  73: z 在 Vec3i 中是 private 访问控制
+  73: 找不到符号
+  83: 找不到符号
+  91: 找不到符号
+  92: 找不到符号
+  94: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinHopperBlockEntity.java (9 errors) ---
+  71: 找不到符号
+  72: 找不到符号
+  74: 找不到符号
+  84: 找不到符号
+  103: 找不到符号
+  110: 找不到符号
+  124: 找不到符号
+  137: 找不到符号
+  142: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinServerPlayerEntity_DeathEvent.java (9 errors) ---
+  65: 找不到符号
+  67: 找不到符号
+  71: 找不到符号
+  77: 找不到符号
+  87: 找不到符号
+  95: 找不到符号
+  96: 找不到符号
+  131: 找不到符号
+  135: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinBucketItem.java (9 errors) ---
+  48: 找不到符号
+  54: 找不到符号
+  55: 找不到符号
+  58: 找不到符号
+  60: 找不到符号
+  71: 找不到符号
+  72: 找不到符号
+  76: 找不到符号
+  78: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\screen\MixinCraftingScreenHandler.java (9 errors) ---
+  63: 找不到符号
+  64: 找不到符号
+  67: 找不到符号
+  72: 找不到符号
+  73: 找不到符号
+  76: 找不到符号
+  77: 找不到符号
+  87: 找不到符号
+  88: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBlockEntityState.java (8 errors) ---
+  113: 找不到符号
+  117: 找不到符号
+  118: 找不到符号
+  120: 找不到符号
+  122: 找不到符号
+  125: 找不到符号
+  143: 找不到符号
+  172: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\CraftOfflinePlayer.java (8 errors) ---
+  100: 找不到符号
+  107: 找不到符号
+  108: 找不到符号
+  130: 找不到符号
+  136: 找不到符号
+  138: 找不到符号
+  206: playerDir 在 PlayerDataStorage 中是 private 访问控制
+  533: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftItemFactory.java (8 errors) ---
+  50: 程序包net.minecraft.util.math.random不存在
+  450: 找不到符号
+  451: 找不到符号
+  456: 找不到符号
+  461: 找不到符号
+  466: 找不到符号
+  467: 找不到符号
+  469: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\CraftNBTTagConfigSerializer.java (8 errors) ---
+  30: 找不到符号
+  37: 找不到符号
+  58: 找不到符号
+  61: 找不到符号
+  63: 找不到符号
+  65: 找不到符号
+  68: 找不到符号
+  69: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardEndGateway.java (8 errors) ---
+  36: 找不到符号
+  43: 找不到符号
+  46: 找不到符号
+  51: exactTeleport 在 TheEndGatewayBlockEntity 中是 private 访问控制
+  56: exactTeleport 在 TheEndGatewayBlockEntity 中是 private 访问控制
+  61: age 在 TheEndGatewayBlockEntity 中是 private 访问控制
+  66: age 在 TheEndGatewayBlockEntity 中是 private 访问控制
+  72: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardFirework.java (8 errors) ---
+  28: 找不到符号
+  32: 找不到符号
+  68: 找不到符号
+  70: 找不到符号
+  75: 找不到符号
+  80: 找不到符号
+  85: 找不到符号
+  128: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardHanging.java (8 errors) ---
+  33: 找不到符号
+  37: 找不到符号
+  40: 找不到符号
+  43: 找不到符号
+  46: 找不到符号
+  49: 找不到符号
+  50: 找不到符号
+  58: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardLlama.java (8 errors) ---
+  28: 找不到符号
+  86: 找不到符号
+  91: 找不到符号
+  96: 找不到符号
+  107: 找不到符号
+  112: 找不到符号
+  117: 找不到符号
+  122: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinChorusFruitItem.java (8 errors) ---
+  35: 找不到符号
+  36: 找不到符号
+  40: 找不到符号
+  53: 找不到符号
+  55: 找不到符号
+  56: 找不到符号
+  57: 找不到符号
+  61: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinFirechargeItem.java (8 errors) ---
+  25: 找不到符号
+  26: 找不到符号
+  29: 找不到符号
+  30: 找不到符号
+  33: abilities 在 Player 中是 private 访问控制
+  33: 找不到符号
+  34: 找不到符号
+  35: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinServerScoreboard.java (8 errors) ---
+  31: 找不到符号
+  32: 找不到符号
+  41: 找不到符号
+  54: 找不到符号
+  55: 找不到符号
+  64: 找不到符号
+  72: players 在 PlayerList 中是 private 访问控制
+  74: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\packs\CraftDataPackManager.java (7 errors) ---
+  54: 找不到符号
+  67: 找不到符号
+  82: 找不到符号
+  85: 找不到符号
+  96: 找不到符号
+  104: 找不到符号
+  110: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\trim\CraftTrimPattern.java (7 errors) ---
+  20: 找不到符号
+  33: 找不到符号
+  34: 找不到符号
+  35: 程序包Holder不存在
+  36: 程序包Holder不存在
+  60: 找不到符号
+  63: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBeacon.java (7 errors) ---
+  50: level 在 BlockEntity 中是 protected 访问控制
+  61: 找不到符号
+  74: 找不到符号
+  82: 找不到符号
+  92: 找不到符号
+  97: 找不到符号
+  102: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardFurnace.java (7 errors) ---
+  50: 找不到符号
+  55: 找不到符号
+  56: 找不到符号
+  61: 找不到符号
+  66: 找不到符号
+  71: 找不到符号
+  76: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBrewingStand.java (7 errors) ---
+  59: brewTime在BrewingStandBlockEntity中不是公共的; 无法从外部程序包中对其进行访问
+  64: brewTime在BrewingStandBlockEntity中不是公共的; 无法从外部程序包中对其进行访问
+  69: fuel在BrewingStandBlockEntity中不是公共的; 无法从外部程序包中对其进行访问
+  74: fuel在BrewingStandBlockEntity中不是公共的; 无法从外部程序包中对其进行访问
+  80: 找不到符号
+  90: brewTime在BrewingStandBlockEntity中不是公共的; 无法从外部程序包中对其进行访问
+  95: brewTime在BrewingStandBlockEntity中不是公共的; 无法从外部程序包中对其进行访问
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardCampfire.java (7 errors) ---
+  45: 找不到符号
+  50: 找不到符号
+  56: 找不到符号
+  61: 找不到符号
+  66: 找不到符号
+  71: 找不到符号
+  76: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinPiglinBrain.java (7 errors) ---
+  46: 找不到符号
+  47: 找不到符号
+  48: 找不到符号
+  50: 找不到符号
+  51: 找不到符号
+  56: 找不到符号
+  62: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinBlockItem.java (7 errors) ---
+  79: 找不到符号
+  90: 找不到符号
+  91: 找不到符号
+  97: 找不到符号
+  108: 找不到符号
+  110: 找不到符号
+  113: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinPlayerManager_ChatEvent.java (7 errors) ---
+  67: 找不到符号
+  70: 找不到符号
+  85: 找不到符号
+  110: 找不到符号
+  112: 找不到符号
+  133: players 在 PlayerList 中是 private 访问控制
+  135: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\screen\MixinLecternScreenHandler.java (7 errors) ---
+  59: 找不到符号
+  65: 找不到符号
+  69: 找不到符号
+  72: 找不到符号
+  78: 找不到符号
+  79: 找不到符号
+  80: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\CardboardChunk.java (6 errors) ---
+  164: 对Block的引用不明确
+  473: 对Block的引用不明确
+  67: Block的 single-type-import 已定义具有相同简名的类型
+  88: 对Block的引用不明确
+  96: 对Block的引用不明确
+  482: 对Block的引用不明确
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\PaperRegistryListenerManager.java (6 errors) ---
+  55: 无法将接口 Registry<T>中的方法 getKey应用到给定类型;
+  63: 无法将接口 Registry<T>中的方法 getKey应用到给定类型;
+  71: 方法引用无效
+  77: 无法将接口 Registry<T#2>中的方法 getKey应用到给定类型;
+  89: 找不到符号
+  117: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftContainer.java (6 errors) ---
+  42: 找不到符号
+  47: 找不到符号
+  52: 找不到符号
+  58: 找不到符号
+  64: 找不到符号
+  70: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\entity\CraftEntitySnapshot.java (6 errors) ---
+  43: 找不到符号
+  49: 找不到符号
+  54: 找不到符号
+  60: 找不到符号
+  71: 找不到符号
+  87: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaBanner.java (6 errors) ---
+  31: 找不到符号
+  46: 程序包BannerPatternsComponent不存在
+  48: 程序包BannerPatternsComponent不存在
+  75: 程序包BannerPatternsComponent不存在
+  77: 程序包BannerPatternsComponent不存在
+  77: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaSkull.java (6 errors) ---
+  51: 找不到符号
+  54: 找不到符号
+  101: 找不到符号
+  103: 程序包ProfileComponent不存在
+  106: 找不到符号
+  188: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftResultInventory.java (6 errors) ---
+  25: 找不到符号
+  26: 找不到符号
+  32: 找不到符号
+  33: 找不到符号
+  35: 找不到符号
+  41: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardPotionEffectType.java (6 errors) ---
+  33: 找不到符号
+  47: 找不到符号
+  65: 找不到符号
+  70: 找不到符号
+  159: 找不到符号
+  169: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\AdvancementProgressImpl.java (6 errors) ---
+  37: 找不到符号
+  42: 找不到符号
+  47: 找不到符号
+  48: 找不到符号
+  53: 找不到符号
+  58: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBanner.java (6 errors) ---
+  81: 程序包BannerPatternsComponent不存在
+  139: baseColor 在 BannerBlockEntity 中是 private 访问控制
+  139: 找不到符号
+  151: 找不到符号
+  163: 找不到符号
+  169: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardLootableBlock.java (6 errors) ---
+  52: 找不到符号
+  63: 找不到符号
+  82: lootTableSeed 在 RandomizableContainerBlockEntity 中是 protected 访问控制
+  91: 找不到符号
+  92: 找不到符号
+  95: 不兼容的类型: ResourceLocation无法转换为Optional<ResourceKey<LootTable>>
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardAbstractHorse.java (6 errors) ---
+  60: 找不到符号
+  71: 找不到符号
+  76: 找不到符号
+  81: 找不到符号
+  105: 找不到符号
+  109: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardFishTropical.java (6 errors) ---
+  39: 找不到符号
+  44: 找不到符号
+  49: 找不到符号
+  54: 找不到符号
+  59: 找不到符号
+  64: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinSignBlockEntity.java (6 errors) ---
+  38: 找不到符号
+  41: 找不到符号
+  42: 找不到符号
+  43: 找不到符号
+  44: 找不到符号
+  45: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\inventory\MixinDoubleInventory.java (6 errors) ---
+  28: 找不到符号
+  29: 找不到符号
+  41: 找不到符号
+  42: 找不到符号
+  48: 找不到符号
+  49: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinDyeItem.java (6 errors) ---
+  35: 找不到符号
+  39: 找不到符号
+  43: 找不到符号
+  46: 找不到符号
+  48: 找不到符号
+  50: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinFishingRodItem.java (6 errors) ---
+  30: 找不到符号
+  31: 找不到符号
+  41: 找不到符号
+  42: 找不到符号
+  45: 找不到符号
+  46: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinLeadItem.java (6 errors) ---
+  49: 找不到符号
+  56: 找不到符号
+  63: 找不到符号
+  65: 找不到符号
+  70: 找不到符号
+  75: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardInventoryView.java (5 errors) ---
+  70: 找不到符号
+  71: 找不到符号
+  76: 找不到符号
+  109: 找不到符号
+  111: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftBlockState.java (5 errors) ---
+  86: 找不到符号
+  211: 找不到符号
+  257: 找不到符号
+  368: 找不到符号
+  369: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftRedstoneWire.java (5 errors) ---
+  18: 找不到符号
+  19: 找不到符号
+  20: 找不到符号
+  21: 找不到符号
+  66: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftTrapdoor.java (5 errors) ---
+  18: 找不到符号
+  32: 找不到符号
+  51: 找不到符号
+  65: 找不到符号
+  79: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaMap.java (5 errors) ---
+  26: 找不到符号
+  30: 找不到符号
+  31: 找不到符号
+  56: 找不到符号
+  95: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaSpawnEgg.java (5 errors) ---
+  118: 找不到符号
+  136: 找不到符号
+  165: 找不到符号
+  184: 找不到符号
+  215: 方法引用无效
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaSuspiciousStew.java (5 errors) ---
+  30: 找不到符号
+  49: 程序包SuspiciousStewEffectsComponent不存在
+  54: 程序包SuspiciousStewEffectsComponent不存在
+  83: 程序包SuspiciousStewEffectsComponent不存在
+  85: 程序包SuspiciousStewEffectsComponent不存在
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\potion\CraftPotionType.java (5 errors) ---
+  31: 找不到符号
+  40: 找不到符号
+  46: 找不到符号
+  48: 找不到符号
+  98: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBeehive.java (5 errors) ---
+  45: 找不到符号
+  51: 找不到符号
+  56: 找不到符号
+  61: 找不到符号
+  66: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardBell.java (5 errors) ---
+  53: 找不到符号
+  58: 找不到符号
+  63: resonating 在 BellBlockEntity 中是 private 访问控制
+  68: 找不到符号
+  79: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardLectern.java (5 errors) ---
+  36: 找不到符号
+  41: 找不到符号
+  46: 找不到符号
+  51: 找不到符号
+  58: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardAttributeInstance.java (5 errors) ---
+  56: 找不到符号
+  86: 找不到符号
+  94: 找不到符号
+  98: 找不到符号
+  133: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\TameableAnimalImpl.java (5 errors) ---
+  23: 找不到符号
+  30: 找不到符号
+  48: 找不到符号
+  65: 找不到符号
+  76: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardCat.java (5 errors) ---
+  138: 找不到符号
+  143: 找不到符号
+  148: 找不到符号
+  153: 找不到符号
+  158: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardTntCart.java (5 errors) ---
+  23: 找不到符号
+  28: 找不到符号
+  40: 找不到符号
+  45: 无法将类 MinecartTNT中的方法 explode应用到给定类型;
+  50: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardDoubleChestInventory.java (5 errors) ---
+  22: 找不到符号
+  23: 找不到符号
+  29: 找不到符号
+  30: 找不到符号
+  45: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinBarrelBlockEntity.java (5 errors) ---
+  60: 找不到符号
+  61: x 在 Vec3i 中是 private 访问控制
+  61: y 在 Vec3i 中是 private 访问控制
+  61: z 在 Vec3i 中是 private 访问控制
+  61: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinBrewingStandBlockEntity.java (5 errors) ---
+  80: fuel在BrewingStandBlockEntity中不是公共的; 无法从外部程序包中对其进行访问
+  81: 找不到符号
+  89: fuel在BrewingStandBlockEntity中不是公共的; 无法从外部程序包中对其进行访问
+  90: fuel在BrewingStandBlockEntity中不是公共的; 无法从外部程序包中对其进行访问
+  90: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinBlockView.java (5 errors) ---
+  27: 找不到符号
+  28: 找不到符号
+  32: 找不到符号
+  33: 找不到符号
+  34: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CardboardScoreboardManager.java (4 errors) ---
+  74: 找不到符号
+  76: 找不到符号
+  82: 找不到符号
+  99: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\PaperRegistryAccess.java (4 errors) ---
+  38: 找不到符号
+  45: 找不到符号
+  59: 找不到符号
+  86: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftStairs.java (4 errors) ---
+  18: 找不到符号
+  32: 找不到符号
+  46: 找不到符号
+  65: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftTripwire.java (4 errors) ---
+  18: 找不到符号
+  32: 找不到符号
+  47: 找不到符号
+  96: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaPotion.java (4 errors) ---
+  42: 找不到符号
+  82: 找不到符号
+  87: 找不到符号
+  88: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\RandomSourceWrapper.java (4 errors) ---
+  6: RandomSourceWrapper不是抽象的, 并且未覆盖RandomSource中的抽象方法forkPositional()
+  14: 方法不会覆盖或实现超类型的方法
+  19: 方法不会覆盖或实现超类型的方法
+  116: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\extras\BukkitChestDoubleInventory.java (4 errors) ---
+  32: 找不到符号
+  33: 找不到符号
+  34: 找不到符号
+  35: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardCommandBlock.java (4 errors) ---
+  51: 找不到符号
+  52: 找不到符号
+  78: 找不到符号
+  79: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardSkull.java (4 errors) ---
+  61: 找不到符号
+  170: 找不到符号
+  215: noteBlockSound 在 SkullBlockEntity 中是 private 访问控制
+  218: noteBlockSound 在 SkullBlockEntity 中是 private 访问控制
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardDragonBattle.java (4 errors) ---
+  51: 找不到符号
+  56: 无法将类 EndDragonFight中的方法 respawnDragon应用到给定类型;
+  72: 找不到符号
+  90: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardPotionUtil.java (4 errors) ---
+  101: 找不到符号
+  105: 找不到符号
+  106: 找不到符号
+  110: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\command\MinecraftCommandWrapper.java (4 errors) ---
+  37: 找不到符号
+  62: 找不到符号
+  64: 找不到符号
+  66: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ZombieImpl.java (4 errors) ---
+  63: 找不到符号
+  69: 找不到符号
+  75: 找不到符号
+  79: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardMinecartSH.java (4 errors) ---
+  38: 找不到符号
+  57: 找不到符号
+  58: 找不到符号
+  61: 不兼容的类型: ResourceLocation无法转换为Optional<ResourceKey<LootTable>>
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ChickenImpl.java (4 errors) ---
+  30: 找不到符号
+  35: 找不到符号
+  40: 找不到符号
+  45: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardChestBlockDoubleInventory.java (4 errors) ---
+  25: 找不到符号
+  26: 找不到符号
+  27: 找不到符号
+  28: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\CardboardChunkSnapshot.java (4 errors) ---
+  77: 找不到符号
+  141: 找不到符号
+  169: 找不到符号
+  195: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\WorldBorderImpl.java (4 errors) ---
+  68: 找不到符号
+  89: 找不到符号
+  94: 找不到符号
+  130: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinFlintAndSteelItem.java (4 errors) ---
+  25: 找不到符号
+  26: 找不到符号
+  29: 找不到符号
+  34: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\entry\RegistryEntry.java (3 errors) ---
+  75: 找不到符号
+  94: 找不到符号
+  106: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\set\NamedRegistryKeySetImpl.java (3 errors) ---
+  33: 找不到符号
+  43: 找不到符号
+  49: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\set\PaperRegistrySets.java (3 errors) ---
+  23: 找不到符号
+  24: 找不到符号
+  38: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\CraftBlockSupport.java (3 errors) ---
+  22: 找不到符号
+  23: 找不到符号
+  24: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftBamboo.java (3 errors) ---
+  18: 找不到符号
+  32: 找不到符号
+  51: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftPistonExtension.java (3 errors) ---
+  18: 找不到符号
+  32: 找不到符号
+  46: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftTripwireHook.java (3 errors) ---
+  18: 找不到符号
+  32: 找不到符号
+  51: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaArmor.java (3 errors) ---
+  30: 找不到符号
+  46: 找不到符号
+  47: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaArmorStand.java (3 errors) ---
+  20: 找不到符号
+  50: 找不到符号
+  115: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaBookSigned.java (3 errors) ---
+  38: 找不到符号
+  119: 找不到符号
+  121: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaCrossbow.java (3 errors) ---
+  29: 找不到符号
+  46: 找不到符号
+  76: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaEntityTag.java (3 errors) ---
+  31: 找不到符号
+  46: 找不到符号
+  73: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\trim\CraftTrimMaterial.java (3 errors) ---
+  37: 找不到符号
+  63: 找不到符号
+  66: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\scoreboard\CraftCriteria.java (3 errors) ---
+  16: 程序包ScoreboardCriterion不存在
+  56: 找不到符号
+  64: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\api\event\CardboardEventManager.java (3 errors) ---
+  35: 找不到符号
+  61: 找不到符号
+  62: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftDecoratedPot.java (3 errors) ---
+  52: 找不到符号
+  61: 找不到符号
+  73: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftMovingPiston.java (3 errors) ---
+  34: 找不到符号
+  38: 找不到符号
+  46: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\AnimalsImpl.java (3 errors) ---
+  49: 找不到符号
+  54: 找不到符号
+  61: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardRaider.java (3 errors) ---
+  35: 找不到符号
+  65: 找不到符号
+  70: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardWither.java (3 errors) ---
+  100: 找不到符号
+  105: 找不到符号
+  110: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\world\ChunkDataImpl.java (3 errors) ---
+  126: 找不到符号
+  128: 找不到符号
+  149: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\block\MixinPistonBlock.java (3 errors) ---
+  51: 找不到符号
+  52: 找不到符号
+  82: 不兼容的类型: Direction无法转换为Vec3i
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\ai\MixinLoseJobOnSiteLossTask.java (3 errors) ---
+  36: 找不到符号
+  42: 找不到符号
+  44: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinBeehiveBlockEntity.java (3 errors) ---
+  32: 找不到符号
+  33: 找不到符号
+  37: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinBatEntity.java (3 errors) ---
+  17: MixinBatEntity不是抽象的, 并且未覆盖MixinBatEntity中的抽象方法setResting(boolean)
+  24: 找不到符号
+  32: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinExperienceOrbEntity.java (3 errors) ---
+  34: 找不到符号
+  36: 找不到符号
+  37: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\loot\MixinRandomChanceWithLootingLootCondition.java (3 errors) ---
+  22: 找不到符号
+  23: 找不到符号
+  27: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\handler\MixinSPNH_SignUpdateEvent.java (3 errors) ---
+  34: 找不到符号
+  43: 找不到符号
+  51: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinLegacyQueryHandler.java (3 errors) ---
+  44: 找不到符号
+  57: 找不到符号
+  74: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinServerHandshakeNetworkHandler.java (3 errors) ---
+  40: hostName 在 ClientIntentionPacket 中是 private 访问控制
+  43: address 在 Connection 中是 private 访问控制
+  50: hostName 在 ClientIntentionPacket 中是 private 访问控制
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\Registries_Bridge.java (3 errors) ---
+  15: 找不到符号
+  18: 程序包ServerDynamicRegistryType不存在
+  19: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\util\nms\ReflectionRemapper.java (3 errors) ---
+  131: 找不到符号
+  136: 找不到符号
+  337: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\PlayerImpl.java (2 errors) ---
+  2413: 找不到符号
+  2729: 不兼容的类型: List<Entry>无法转换为List<UntrustedEntry>
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\com\javazilla\bukkitfabric\interfaces\IMixinChunkHolder.java (2 errors) ---
+  28: 找不到符号
+  39: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CapturedBlockState.java (2 errors) ---
+  39: 找不到符号
+  40: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\WritableCraftRegistry.java (2 errors) ---
+  40: 无法将类 MappedRegistry<T>中的方法 getKey应用到给定类型;
+  41: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\PaperRegistries.java (2 errors) ---
+  121: 无法将类 PaperRegistries中的方法 registryFromNms应用到给定类型;
+  130: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\ServerBuildInfoImpl.java (2 errors) ---
+  47: 找不到符号
+  48: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftCoralFanWallAbstract.java (2 errors) ---
+  18: 找不到符号
+  37: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftIronBars.java (2 errors) ---
+  19: 找不到符号
+  68: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftPiston.java (2 errors) ---
+  18: 找不到符号
+  32: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftPistonMoving.java (2 errors) ---
+  18: 找不到符号
+  32: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftRedstoneTorchWall.java (2 errors) ---
+  18: 找不到符号
+  37: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\damage\CraftDamageEffect.java (2 errors) ---
+  22: 找不到符号
+  27: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\entity\CraftEntityFactory.java (2 errors) ---
+  22: 找不到符号
+  26: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\entity\CraftEntityType.java (2 errors) ---
+  16: 找不到符号
+  27: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\entity\memory\CraftMemoryMapper.java (2 errors) ---
+  63: 找不到符号
+  64: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\generator\structure\CraftGeneratedStructure.java (2 errors) ---
+  25: 找不到符号
+  37: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\util\CraftMenuBuilder.java (2 errors) ---
+  20: 找不到符号
+  24: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaBook.java (2 errors) ---
+  42: 找不到符号
+  97: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardChest.java (2 errors) ---
+  71: 找不到符号
+  162: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardEnderchest.java (2 errors) ---
+  54: 找不到符号
+  55: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardHopper.java (2 errors) ---
+  106: 找不到符号
+  112: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardPotionBrewer.java (2 errors) ---
+  42: 找不到符号
+  43: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardServerListPingEvent.java (2 errors) ---
+  27: 找不到符号
+  28: players 在 PlayerList 中是 private 访问控制
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\AgeableImpl.java (2 errors) ---
+  16: 找不到符号
+  21: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardBat.java (2 errors) ---
+  32: 找不到符号
+  37: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ThrowableProjectileImpl.java (2 errors) ---
+  19: 找不到符号
+  22: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardSpellcaster.java (2 errors) ---
+  26: 找不到符号
+  32: 不兼容的类型: boolean无法转换为IllagerSpell
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardEvoker.java (2 errors) ---
+  31: 找不到符号
+  37: 不兼容的类型: boolean无法转换为IllagerSpell
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardFishHook.java (2 errors) ---
+  43: 找不到符号
+  119: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardGuardian.java (2 errors) ---
+  54: 找不到符号
+  66: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardPigZombie.java (2 errors) ---
+  16: 找不到符号
+  21: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardShulker.java (2 errors) ---
+  44: 找不到符号
+  57: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardThrownPotion.java (2 errors) ---
+  32: 找不到符号
+  44: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\VillagerZombieImpl.java (2 errors) ---
+  50: 找不到符号
+  61: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\tag\CraftGameEventTag.java (2 errors) ---
+  30: 找不到符号
+  36: 不兼容的类型: int无法转换为ResourceLocation
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\tag\EntityTagImpl.java (2 errors) ---
+  36: 找不到符号
+  40: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\util\CardboardRayTraceResult.java (2 errors) ---
+  24: 找不到符号
+  37: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\block\MixinShearsDispenserBehavior.java (2 errors) ---
+  40: 找不到符号
+  66: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\ai\MixinVillagerBreedTask.java (2 errors) ---
+  39: 找不到符号
+  40: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\block\MixinLockableContainerBlockEntity.java (2 errors) ---
+  19: 找不到符号
+  20: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinItemEntity.java (2 errors) ---
+  53: 找不到符号
+  54: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinArmorStandItem.java (2 errors) ---
+  23: 找不到符号
+  30: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\item\MixinMinecraftItem.java (2 errors) ---
+  45: 找不到符号
+  48: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinCommandManager.java (2 errors) ---
+  62: 找不到符号
+  67: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinDedicatedServer.java (2 errors) ---
+  73: 找不到符号
+  107: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinServerNetworkConfiguration.java (2 errors) ---
+  27: 找不到符号
+  31: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\recipe\MixinIngredient.java (2 errors) ---
+  51: 找不到符号
+  56: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\screen\MixinScreenHandler.java (2 errors) ---
+  32: 找不到符号
+  88: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\screen\MixinScreenHandlerContext.java (2 errors) ---
+  40: <匿名org.cardboardpowered.mixin.screen.MixinScreenHandlerContext$1>不是抽象的, 并且未覆盖ContainerLevelAccess中的抽象方法<T>evaluate(BiFunction<Level,BlockPos,T>)
+  52: 方法不会覆盖或实现超类型的方法
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinServerEntityHandler.java (2 errors) ---
+  38: 找不到符号
+  50: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinServerWorld.java (2 errors) ---
+  67: 找不到符号
+  102: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\map\MapViewImpl.java (1 errors) ---
+  62: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\map\MapCanvasImpl.java (1 errors) ---
+  53: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\persistence\CraftPersistentDataContainer.java (1 errors) ---
+  100: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\com\javazilla\bukkitfabric\interfaces\IMixinLootContextParameters.java (1 errors) ---
+  8: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMerchantRecipe.java (1 errors) ---
+  55: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMerchant.java (1 errors) ---
+  68: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\com\mohistmc\banner\bukkit\nms\utils\SpigotReader.java (1 errors) ---
+  34: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\com\mohistmc\banner\bukkit\nms\utils\SpigotReader2.java (1 errors) ---
+  43: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\data\PaperEnchantmentRegistryEntry.java (1 errors) ---
+  51: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\io\papermc\paper\registry\data\util\Conversions.java (1 errors) ---
+  22: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\CraftRegistry.java (1 errors) ---
+  217: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\banner\CraftPatternType.java (1 errors) ---
+  40: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftBeetroot.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftCarrots.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftCoralDead.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftCoralFanAbstract.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftDirtSnow.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftFluids.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftPotatoes.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftRedstoneOre.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftRotatable.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftSkullPlayer.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftSkullPlayerWall.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftSnow.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftSoil.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftTallPlant.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\block\impl\CraftWitherSkullWall.java (1 errors) ---
+  18: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\CraftMusicInstrument.java (1 errors) ---
+  32: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\damage\CraftDamageSource.java (1 errors) ---
+  81: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\generator\structure\CraftStructure.java (1 errors) ---
+  29: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\generator\structure\CraftStructurePiece.java (1 errors) ---
+  17: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftContainer.java (1 errors) ---
+  208: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMenuType.java (1 errors) ---
+  86: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaCharge.java (1 errors) ---
+  22: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaEnchantedBook.java (1 errors) ---
+  23: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaFirework.java (1 errors) ---
+  30: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaKnowledgeBook.java (1 errors) ---
+  23: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\inventory\CraftMetaLeatherArmor.java (1 errors) ---
+  35: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\map\CraftMapCursor.java (1 errors) ---
+  87: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\potion\CraftPotionEffectType.java (1 errors) ---
+  24: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\potion\CraftPotionEffectTypeCategory.java (1 errors) ---
+  16: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\CraftLocation.java (1 errors) ---
+  25: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\bukkit\craftbukkit\util\CraftVoxelShape.java (1 errors) ---
+  21: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\adventure\NBTLegacyHoverEventSerializer.java (1 errors) ---
+  21: 方法引用无效
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardConduit.java (1 errors) ---
+  61: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardDispenser.java (1 errors) ---
+  64: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CardboardDropper.java (1 errors) ---
+  59: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftSculkSensor.java (1 errors) ---
+  37: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftCrafter.java (1 errors) ---
+  63: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftSculkCatalyst.java (1 errors) ---
+  29: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\block\CraftSculkShrieker.java (1 errors) ---
+  34: shriek(ServerLevel,Entity) 在 SculkShriekerBlockEntity 中是 private 访问控制
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\CardboardModdedItem.java (1 errors) ---
+  25: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\command\BukkitCommandWrapper.java (1 errors) ---
+  82: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\AbstractProjectile.java (1 errors) ---
+  76: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\AbstractVillagerImpl.java (1 errors) ---
+  211: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardChestedHorse.java (1 errors) ---
+  31: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardComplexPart.java (1 errors) ---
+  24: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardHorse.java (1 errors) ---
+  44: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardPhantom.java (1 errors) ---
+  45: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardSnowman.java (1 errors) ---
+  24: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\CardboardVex.java (1 errors) ---
+  39: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ExperienceOrbImpl.java (1 errors) ---
+  76: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\LightningStrikeImpl.java (1 errors) ---
+  119: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\MushroomImpl.java (1 errors) ---
+  91: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\ParrotImpl.java (1 errors) ---
+  43: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\entity\TridentImpl.java (1 errors) ---
+  62: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CardboardMerchantInventory.java (1 errors) ---
+  28: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\CraftInventoryJukebox.java (1 errors) ---
+  20: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\recipe\CardboardComplexRecipe.java (1 errors) ---
+  24: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\recipe\CardboardShapedRecipe.java (1 errors) ---
+  55: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\inventory\recipe\CardboardShapelessRecipe.java (1 errors) ---
+  43: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\ProfileBanList.java (1 errors) ---
+  67: getUser()在StoredUserEntry中不是公共的; 无法从外部程序包中对其进行访问
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\tag\ItemTagImpl.java (1 errors) ---
+  40: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\impl\util\LazyPlayerSet.java (1 errors) ---
+  22: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\block\MixinBambooSaplingBlock.java (1 errors) ---
+  14: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\block\MixinEndPortalBlock.java (1 errors) ---
+  30: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\block\MixinNetherPortalBlock.java (1 errors) ---
+  26: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinCreeperEntity.java (1 errors) ---
+  38: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinEggEntity.java (1 errors) ---
+  69: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinExperienceBottleEntity.java (1 errors) ---
+  26: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinFireworkRocketEntity.java (1 errors) ---
+  21: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinLeashKnotEntity.java (1 errors) ---
+  47: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinPlayerEntity.java (1 errors) ---
+  26: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinSlimeEntity.java (1 errors) ---
+  81: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\entity\MixinThrownItemEntity.java (1 errors) ---
+  26: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\inventory\MixinEnderChestInventory.java (1 errors) ---
+  24: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\inventory\MixinTraderInventory.java (1 errors) ---
+  46: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\loot\MixinSurvivesExplosionLootCondition.java (1 errors) ---
+  16: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinComponentChanges.java (1 errors) ---
+  41: map 在 Builder 中是 private 访问控制
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinServerCommandSource.java (1 errors) ---
+  16: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinSimplePluginManager.java (1 errors) ---
+  542: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\MixinStyle.java (1 errors) ---
+  19: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\handler\MixinSPNH_PlayerCommandPreprocessEvent_1_18.java (1 errors) ---
+  52: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinClientConnection.java (1 errors) ---
+  21: channel 在 Connection 中是 private 访问控制
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\network\MixinServerQueryNetworkHandler.java (1 errors) ---
+  64: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\recipe\MixinServerRecipeBook.java (1 errors) ---
+  19: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\registry\MixinReloadableRegistries.java (1 errors) ---
+  48: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinWorld.java (1 errors) ---
+  77: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinServerWorldAccess.java (1 errors) ---
+  13: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\mixin\world\MixinWorldSaveHandler.java (1 errors) ---
+  156: 找不到符号
+
+--- G:\Desktop\neo-cardboard-1.21.1\cardboard-neoforge-1.21.1\src\main\java\org\cardboardpowered\util\nms\Ref.java (1 errors) ---
+  135: 找不到符号
